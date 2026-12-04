@@ -3,6 +3,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { initTelemetry, setTelemetryUser, trackScreen } from './lib/telemetry';
 import { supabase } from './lib/supabase';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import { idbPersister } from './lib/offline';
@@ -107,6 +108,8 @@ function App() {
   const [recovery, setRecovery] = useState(() => /type=recovery/.test(window.location.hash) || window.location.pathname.endsWith('/reset-password'));
   useEffect(() => { const { data } = supabase.auth.onAuthStateChange((e) => { if (e === 'PASSWORD_RECOVERY') setRecovery(true); }); return () => data.subscription.unsubscribe(); }, []);
   useRealtime(!!session);
+  useEffect(() => { if (session !== undefined) setTelemetryUser(session?.user.id ?? null); }, [session]);
+  useEffect(() => { trackScreen(loc.pathname); }, [loc.pathname]);
   // Privacy Policy and Terms open for everyone, signed in or not (store listings link to them)
   if (/\/(privacy|terms)\/?$/.test(loc.pathname)) return <Suspense fallback={opening}><LegalPage /></Suspense>;
   if (session === undefined) return opening;
@@ -155,6 +158,8 @@ function App() {
 }
 
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => undefined));
+
+initTelemetry();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

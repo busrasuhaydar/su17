@@ -5,6 +5,7 @@ import { AlertTriangle, KeyRound, LogOut, ShieldCheck, Trash2 } from 'lucide-rea
 import { Field, useToast } from '../../components/ui';
 import { errText, supabase } from '../../lib/supabase';
 import { clearLocalData } from '../../lib/data';
+import { PrivacySwitches } from '../../components/Privacy';
 
 export function AccountDanger() {
   const toast = useToast();
@@ -49,6 +50,7 @@ export function AccountDanger() {
         <Link className="small" to="/privacy">Privacy Policy</Link>
         <Link className="small" to="/terms">Terms of Use</Link>
       </div>
+      <PrivacySwitches />
 
       <div className="acct-danger">
         <b><AlertTriangle size={15} /> Delete my account</b>

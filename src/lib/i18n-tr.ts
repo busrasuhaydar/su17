@@ -2157,4 +2157,10 @@ export const TR: Record<string, string> = {
   "In-app reminder the day before and on the day (09:00) is automatic.": "Bir gün önce ve o gün (09:00) uygulama içi hatırlatma otomatik gelir.",
   "Set a date to get reminders.": "Hatırlatma almak için bir tarih seç.",
   "Done early? The next date counts from today": "Erken mi yaptın? Sonraki tarih bugünden sayılır",
+  "Help improve SU'rreal": "SU'rreal'i geliştirmeye yardım et",
+  "Share anonymous usage statistics (which screens are used, never your words). You can change this any time in Settings → Account.": "Anonim kullanım istatistiklerini paylaş (hangi ekranların kullanıldığı; yazdıkların asla). Bunu istediğin zaman Ayarlar → Hesap'tan değiştirebilirsin.",
+  "Allow": "İzin ver",
+  "No thanks": "Hayır, teşekkürler",
+  "Send crash reports (no personal data)": "Çökme raporlarını gönder (kişisel veri yok)",
+  "Share anonymous usage statistics": "Anonim kullanım istatistiklerini paylaş",
 };

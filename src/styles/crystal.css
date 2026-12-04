@@ -4259,3 +4259,8 @@ html #root#root .tg .tg-item :is(.tg-title, .tg-desc) { white-space: normal !imp
 html #root#root .tg .tg-item .tg-tags { flex-wrap: wrap; }
 html #root#root .routine > .row { flex-shrink: 0; }
 html #root#root .mail-opt { gap: 10px; align-items: center; flex-wrap: wrap; }
+
+/* 14su: privacy switches (Settings → Account) + consent card */
+html #root#root .acct-privacy { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+html #root#root .acct-privacy label { align-items: center; cursor: pointer; }
+html #root#root .consent p { margin: 0 0 12px; }

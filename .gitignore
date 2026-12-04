@@ -12,3 +12,8 @@ ios/App/App/public/
 
 # local copy of a personal layout
 home-layout-backup-*.json
+
+# tests
+.env.e2e
+playwright-report/
+test-results/

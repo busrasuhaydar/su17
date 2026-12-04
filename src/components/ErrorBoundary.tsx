@@ -1,6 +1,7 @@
 // Crash protection: an error in one screen shows a friendly card with "Try again" instead of a white page.
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 import { RefreshCw, RotateCcw } from 'lucide-react';
+import { reportError } from '../lib/telemetry';
 
 type Props = { children: ReactNode; inline?: boolean };
 type State = { error: Error | null };
@@ -10,6 +11,7 @@ export class ErrorBoundary extends Component<Props, State> {
   static getDerivedStateFromError(error: Error): State { return { error }; }
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error('Screen crashed', error, info.componentStack);
+    if (!/Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module/i.test(error.message)) reportError(error, { componentStack: info.componentStack ?? '' });
     // a new app version was deployed while this tab was open: the old screen file is gone → reload once
     if (/Failed to fetch dynamically imported module|Importing a module script failed|error loading dynamically imported module/i.test(error.message)) {
       try { if (!sessionStorage.getItem('su:reloaded')) { sessionStorage.setItem('su:reloaded', '1'); location.reload(); } } catch { /* storage blocked */ }

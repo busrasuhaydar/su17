@@ -34,6 +34,7 @@ function greeting(min: number) {
 interface Item { id: string; at: number; end: number; title: string; sub: string; task?: Task; event?: import('../lib/types').CalEvent; done: boolean }
 
 import { QuickNote } from './Inbox';
+import { AnalyticsConsent } from '../components/Privacy';
 import { EditableItem, Sortable, useEditMode, useLayout, type Size } from '../lib/layout';
 import { AddCardDialog, CustomCardView, NowCard, PresetBar, cardIcon, cardLabel } from './HomeCards';
 
@@ -249,6 +250,7 @@ export default function Home() {
       </section>
 
       <Welcome />
+      <AnalyticsConsent />
       <Sortable ids={lay.items.map((i) => i.id)} onMove={lay.move} disabled={!edit.on}>
         <div ref={setGridEl} className="home-grid hg">
           {lay.items.map((it) => {
