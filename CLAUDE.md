@@ -207,3 +207,8 @@ Rules at the END of `src/styles/crystal.css` win; earlier crystal blocks are ove
 ## 14su (4 Dec 2026) — copy of 13su + tests and telemetry (no repo of its own yet; remote still points at 13su — do not push)
 - Tests: `npm test` (Vitest, `tests/unit/`: rrule, dateParse, telemetry privacy), `npm run test:e2e` (Playwright, `tests/e2e/`, own dev server on port 5195, desktop 1440 + phone 375). Signed-in tests need a TEST account in git-ignored `.env.e2e` (`E2E_EMAIL`, `E2E_PASSWORD`), otherwise skipped. Vitest stays on v2 (Vite 5).
 - Telemetry `src/lib/telemetry.ts`: Sentry crash reports (`VITE_SENTRY_DSN`, on by default, user can switch off) + PostHog usage stats (`VITE_POSTHOG_KEY`, optional `VITE_POSTHOG_HOST`, default EU; only after "Allow" on the Home consent card `AnalyticsConsent`). Nothing is sent without the keys. Never send emails, titles or text: only account id, screen name (`screenName` strips ids/dates/slugs) and write events from `trackingFetch` (`tasks_created`, `pages_deleted`, `rpc_complete_task`…). Switches: Settings → Account (`PrivacySwitches`, `src/components/Privacy.tsx`). ErrorBoundary reports crashes.
+
+## 14su published (6 Dec 2026) — overrides "no repo of its own yet" above
+- Repo `busrasuhaydar/14su` (remote `journal14`), live https://busrasuhaydar.github.io/14su/.
+- Same code also in `justssu/su-crystal-journal-en` (remote `crystalen`, gh account `justssu`: `gh auth switch -u justssu` before pushing, switch back after), live https://justssu.github.io/su-crystal-journal-en/.
+- Both deploy with `.github/workflows/deploy.yml` (Pages source = GitHub Actions). Do not push to `origin`/13su remotes from here.
