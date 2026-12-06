@@ -18,6 +18,7 @@ import { AutomationSettings } from './settings/Automations';
 import { TemplateSettings } from './settings/Templates';
 import { ImportSettings } from './settings/Import';
 import { CalendarSyncSettings } from './settings/CalendarSync';
+import { LangToggle } from '../components/LangToggle';
 import { NotebookSettings, AppearanceSettings, CalendarSettings, DefinitionSettings, LayoutBackup } from './settings/Personalize';
 import { supabase } from '../lib/supabase';
 import { todayKey } from '../lib/dates';
@@ -61,6 +62,10 @@ export default function SettingsPage() {
         </div>
       </section>
 
+      <section className="glass panel set-lang">
+        <div className="panel-head"><h2>Language</h2></div>
+        <LangToggle />
+      </section>
       <NotebookSettings />
       <section className="glass panel">
         <div className="panel-head"><h2>Profile</h2></div>

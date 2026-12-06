@@ -10,7 +10,7 @@ import {
   addToGallery, uploadFile, useIdeas, useMemory, useNotes, useOppDates, useOpportunities, usePages, usePosts, useProgress, useProjectHistory,
   useProfile, useProjectOpps, useProjects, useRowMutation, useSaveProject, useSaveTask, useStages, useTasks,
 } from '../../lib/data';
-import { addDays, addMonths, dayKeyOf, daysBetween, formatLong, formatRelative, formatShort, hhmm, minutesOf, monthMatrix, MONTHS, parseKey, startOfMonth, todayKey, WEEKDAYS_SHORT, weekHead } from '../../lib/dates';
+import { addDays, addMonths, dayKeyOf, daysBetween, formatLong, formatRelative, formatShort, timeOf, hhmm, minutesOf, monthMatrix, MONTHS, parseKey, startOfMonth, todayKey, WEEKDAYS_SHORT, weekHead } from '../../lib/dates';
 import {
   IDEA_CATEGORY_LABEL, MEMORY_KIND_LABEL, OPP_DATE_LABEL, OPP_STATUS_COLOR, OPP_STATUS_LABEL, PRIORITY_LABEL, PROJECT_ICONS, PROJECT_STATUS_LABEL,
   type FileRec, type Project, type Task, type TaskStatus,
@@ -457,7 +457,7 @@ function NotesIdeasTab({ p }: { p: Project }) {
         ))}
         {notes.data?.map((n) => (
           <div key={n.id} className="glass note-card">
-            <div className="row" style={{ justifyContent: 'space-between' }}><span className="chip">{n.kind === 'note' ? 'Note' : 'Reference'}</span><span className="small muted">{formatShort(dayKeyOf(n.created_at))}</span></div>
+            <div className="row" style={{ justifyContent: 'space-between' }}><span className="chip">{n.kind === 'note' ? 'Note' : 'Reference'}</span><span className="small muted">{formatShort(dayKeyOf(n.created_at))} · {timeOf(n.created_at)}</span></div>
             <b>{n.title}</b>{n.body && <p className="small" style={{ whiteSpace: 'pre-wrap' }}>{n.body}</p>}
             {n.url && <a className="small" href={n.url} target="_blank" rel="noopener noreferrer">{n.url.replace(/^https?:\/\//, '').slice(0, 50)}</a>}
             <select id={`nt-${n.id}`} className="select" style={{ padding: '5px 8px', fontSize: 12 }} value={n.task_id ?? ''} onChange={(e) => mut.mutate({ op: 'update', id: n.id, row: { task_id: e.target.value || null } })} aria-label="Link to task">

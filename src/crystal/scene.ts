@@ -42,6 +42,7 @@ export const crystal = {
 
 let wake = () => {};
 let loadBg: (url: string | null) => void = () => {};
+try { if (localStorage.getItem('su:bgdark') === '1') document.documentElement.classList.add('bg-dark'); } catch { /* */ }
 let pendingBg: string | null | undefined;
 /** Arkaplan görselini değiştir (null = varsayılan şato). Sahne kurulmadan çağrılırsa bekletilir. */
 export function setBackground(url: string | null) { pendingBg = url; loadBg(url); }
@@ -174,6 +175,8 @@ export function startCrystal(canvas: HTMLCanvasElement): () => void {
       if (side === null || (part && el.style.visibility === 'hidden')) continue;
       // inside a closed <details> (not its summary): hidden, yet the browser still reports a box → no glass
       if (el.parentElement?.closest('details:not([open])') && !el.closest('summary')) continue;
+      // touch screens: boxes in scrolling content get CSS glass (WebGL lags one frame behind native scrolling = jitter)
+      if (coarse && el.closest('.cb-scroll')) { if (!el.classList.contains('css-glass')) el.classList.add('css-glass'); continue; }
       const b = el.getBoundingClientRect();
       if (b.width < 8 || b.height < 8 || b.bottom < 0 || b.top > viewH) continue;
       let cx0 = Math.max(0, b.left), cy0 = Math.max(0, b.top), cx1 = Math.min(viewW, b.right), cy1 = Math.min(viewH, b.bottom);
@@ -434,8 +437,8 @@ export function startCrystal(canvas: HTMLCanvasElement): () => void {
   const modeObs = new MutationObserver(() => { boxEls = null; wake(); });
   modeObs.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   // kaydırırken kare hızı sınırı yok: cam levhalar DOM ile aynı karede ölçülür/çizilir (60 fps içerik, 30 fps cam titremesi olmaz)
-  const onScroll = () => { lastInput = performance.now(); scrollUntil = lastInput + (coarse ? 900 : 220); wake(); };
-  if (coarse) document.addEventListener('touchmove', onScroll, { capture: true, passive: true });
+  // touch: nothing drawn by WebGL moves with the page, so scrolling needs no extra frames (keeps native scrolling smooth)
+  const onScroll = () => { lastInput = performance.now(); if (!coarse) scrollUntil = lastInput + 220; wake(); };
   document.addEventListener('scroll', onScroll, { capture: true, passive: true });
   addEventListener('resize', onResize);
   // tarayıcı menüsünden yakınlaştırma: devicePixelRatio değişince de tuvali yeniden kur

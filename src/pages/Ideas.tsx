@@ -12,7 +12,7 @@ import { PageHead } from '../components/Shell';
 import { ConfirmButton, Dialog, Empty, Field, useToast } from '../components/ui';
 import { TagList, TagPicker } from '../components/TagPicker';
 import { useIdeas, useProjects, useRowMutation, useSoftDelete } from '../lib/data';
-import { dayKeyOf, formatShort } from '../lib/dates';
+import { dayKeyOf, formatShort, timeOf } from '../lib/dates';
 import { slugify, supabase } from '../lib/supabase';
 import { IDEA_CATEGORY_LABEL, type Idea, type IdeaCategory } from '../lib/types';
 
@@ -50,7 +50,7 @@ export default function IdeasPage() {
           return (
             <DragRow key={i.id} id={i.id} enabled={lp.mode === 'manual'} className="card-drag">
             <div className="glass panel proj-card" onClick={() => setEdit(i)} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && setEdit(i)} style={{ opacity: i.status === 'archived' ? 0.6 : 1 }}>
-              <div className="row" style={{ justifyContent: 'space-between' }}><span className="chip">{IDEA_CATEGORY_LABEL[i.category]}</span><span className="small muted">{formatShort(dayKeyOf(i.created_at))}</span></div>
+              <div className="row" style={{ justifyContent: 'space-between' }}><span className="chip">{IDEA_CATEGORY_LABEL[i.category]}</span><span className="small muted">{formatShort(dayKeyOf(i.created_at))} · {timeOf(i.created_at)}</span></div>
               <h3>{i.title}</h3>
               <TagList type="idea" id={i.id} />
               {i.body && <p className="small" style={{ margin: 0, whiteSpace: 'pre-wrap', display: '-webkit-box', WebkitLineClamp: 4, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{i.body}</p>}

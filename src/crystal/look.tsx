@@ -65,6 +65,24 @@ async function cacheBackground(path: string | null, url: string | null) {
   } catch { /* offline */ }
 }
 
+/** Readable on any picture: how dark is the background behind the notebook → light text + smoky glass (html.bg-dark). */
+function measureTone(url: string | null) {
+  const set = (dark: boolean) => { document.documentElement.classList.toggle('bg-dark', dark); try { localStorage.setItem('su:bgdark', dark ? '1' : '0'); } catch { /* */ } };
+  if (!url) { set(false); return; } // built-in castle picture is light
+  const im = new Image(); im.crossOrigin = 'anonymous';
+  im.onload = () => {
+    try {
+      const cv = document.createElement('canvas'); cv.width = 32; cv.height = 32;
+      const cx = cv.getContext('2d', { willReadFrequently: true })!; cx.drawImage(im, 0, 0, 32, 32);
+      const d = cx.getImageData(4, 0, 24, 32).data; let L = 0;
+      for (let i = 0; i < d.length; i += 4) L += (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255;
+      set(L / (d.length / 4) < 0.52);
+    } catch { /* no CORS: keep the last choice */ }
+  };
+  im.src = url;
+}
+try { if (localStorage.getItem('su:bgdark') === '1') document.documentElement.classList.add('bg-dark'); } catch { /* */ }
+
 /** Shell'de bir kez: özel arkaplanı sahneye ve CSS yedeğine uygular. */
 export function useApplyBackground() {
   const profile = useProfile();
@@ -72,10 +90,11 @@ export function useApplyBackground() {
   const url = useLookUrl('bg');
   useEffect(() => {
     if (!profile.data) return;
-    if (!path) { setPref('bgCustom', '0'); setBackground(null); void cacheBackground(null, null); return; }
+    if (!path) { setPref('bgCustom', '0'); setBackground(null); measureTone(null); void cacheBackground(null, null); return; }
     setPref('bgCustom', '1');
     if (!url) return;
     setBackground(url);
+    measureTone(url);
     if (path !== bootPath) void cacheBackground(path, url);
   }, [profile.data, path, url]);
 }

@@ -115,3 +115,6 @@ export function daysBetween(a: DayKey, b: DayKey) {
   return Math.round((Date.UTC(B.y, B.m, B.d) - Date.UTC(A.y, A.m, A.d)) / 86400000);
 }
 export const isValidKey = (k?: string): k is DayKey => !!k && /^\d{4}-\d{2}-\d{2}$/.test(k) && parseKey(k).d <= daysInMonth(parseKey(k).y, parseKey(k).m);
+
+/** Clock time of a timestamp (Istanbul), e.g. 14:05 — shown next to dates on notes and ideas. */
+export function timeOf(iso: string) { return new Date(iso).toLocaleTimeString('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit' }); }

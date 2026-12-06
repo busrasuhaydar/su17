@@ -15,7 +15,7 @@ import { REMINDER_OPTIONS, RRULE_LABEL } from '../lib/types';
 import { shareOriginal, useCollectionArt, useNfts } from '../lib/nft';
 import { HeroArt } from '../components/HeroArt';
 import { bostonTime, useHomePrefs, usePrefsWriter } from '../lib/ui';
-import { IDEA_CATEGORY_LABEL, OPP_DATE_LABEL, PLATFORM_LABEL, POST_STATUS_LABEL, type Platform, type Task } from '../lib/types';
+import { OPP_DATE_LABEL, PLATFORM_LABEL, POST_STATUS_LABEL, type Platform, type Task } from '../lib/types';
 import { EVENT_KIND_LABEL, PRIORITY_ORDER, PROJECT_STATUS_LABEL } from '../lib/types';
 
 
@@ -391,7 +391,7 @@ function IdeasCard() {
           {recent.map((i) => (
             <Link key={i.id} to="/ideas" className="idea-it">
               <b>{i.title}</b>
-              <span className="small muted">{IDEA_CATEGORY_LABEL[i.category]}</span>
+              {i.body?.trim() && <span className="idea-snip">{i.body.trim().replace(/\s+/g, ' ').slice(0, 140)}</span>}
               <Stamp created={i.created_at} updated={i.updated_at} />
             </Link>
           ))}

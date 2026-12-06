@@ -285,6 +285,8 @@ const setVar = (el: HTMLElement, k: string, v: string) => { if (el.style.getProp
 const NATURAL_H = new WeakMap<HTMLElement, number>();
 function paintFree(main: HTMLElement, list: { el: HTMLElement; key: string; alt: string }[], saved: FreeMap, gap: number, raw: boolean) {
   const m = rekey(saved, list) as FreeMap;
+  // owner (6 Dec 2026): outside the rule-less mode every box is exactly as tall as its content, on every screen (no saved fixed heights)
+  if (!raw) for (const k of Object.keys(m)) if (m[k].s) m[k] = { ...m[k], s: undefined };
   main.classList.toggle('fx-raw', raw);
   document.documentElement.classList.add('fx-free-on');
   main.classList.add('fx-free');
@@ -312,7 +314,7 @@ function paintFree(main: HTMLElement, list: { el: HTMLElement; key: string; alt:
       for (const k of Object.keys(shown)) if (k !== it.key && shown[k].y >= v.y + v.h - 1) shown[k] = { ...shown[k], y: shown[k].y - cut };
     }
     const live = Object.fromEntries(items.filter((i) => shown[i.key] && !i.hidden).map((i) => [i.key, shown[i.key]]));
-    const g2 = Math.min(Math.max(gap, 16), 24);
+    const g2 = Math.min(Math.max(gap, 10), 14);
     // a size the user chose is never changed: only push apart what would touch
     if (Object.values(live).some((v) => v.s)) shown = { ...shown, ...resolveFree(live, null, g2, g.W) };
     else {

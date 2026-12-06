@@ -1,6 +1,5 @@
 import { CanvasLayer, ContextMenuLayer } from './FreeCanvas';
 import { BoxOverlay, FreeControls, useFreeformEngine } from '../lib/freeform';
-import { LangToggle } from './LangToggle';
 import { Suspense, useEffect, useLayoutEffect, useState, type ReactNode } from 'react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
@@ -174,7 +173,6 @@ function ShellInner() {
             <Link to="/" className="cb-top-brand"><span className="brand-full">SU'rreal Magical Journal</span><span className="brand-short">SU'rreal</span></Link>
             <div className="utilbar">
               <OfflineBadge />
-              <LangToggle />
               <EditToggle />
               <QuickSearch />
               <NotificationBell />

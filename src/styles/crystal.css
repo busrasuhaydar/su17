@@ -522,8 +522,8 @@ button, a, [role="button"], input, select, textarea, label { touch-action: manip
 html.has-bg body { background-image: var(--bg-img), linear-gradient(180deg, #A99AF0 0%, #E9A9DE 38%, #FFC8B4 66%, #C9B3EE 100%); background-position: center, 0 0; }
 /* dokunmatikte kayan içerikteki cam pencere: CSS camı (arkaplanın şato bölgesi + kristal kenar) → kaydırırken titremez */
 .gl .cr-hero.css-glass, .no-gl .cr-hero {
-  background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,236,248,.18) 60%, rgba(255,255,255,.3)), var(--bg-img, url('/arkaplan.webp')) 82% 58% / auto 175% no-repeat;
-  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.9), inset 0 2px 0 #fff, inset 0 0 40px rgba(255,255,255,.35), 0 18px 40px -22px rgba(130,30,110,.55);
+  background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,.06) 60%, rgba(255,255,255,.18)), var(--bg-img, url('/arkaplan.webp')) 82% 58% / auto 175% no-repeat;
+  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.9), inset 0 2px 0 #fff, inset 0 0 40px rgba(255,255,255,.35), 0 18px 40px -22px rgba(0,0,0,.35);
 }
 html.has-bg .cr-hero.css-glass, html.has-bg.no-gl .cr-hero { background-position: center, center; background-size: auto, cover; }
 
@@ -661,7 +661,7 @@ html.zm .cb-leaf { display: none !important; }
 
 /* yakınlaştırmada tarih kutusunun arkasındaki görsel: sayfa arkaplanıyla aynı hizada, orijinal çözünürlükte (büyütülüp bulanıklaşmaz) */
 html.zm .cr-hero, html.zm.has-bg .cr-hero {
-  background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,236,248,.18) 60%, rgba(255,255,255,.3)) scroll,
+  background: linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,.06) 60%, rgba(255,255,255,.18)) scroll,
     var(--bg-img, url('/arkaplan.webp')) var(--bg-x, 50%) 50% / cover no-repeat fixed !important;
 }
 
@@ -4230,8 +4230,8 @@ html #root#root .main .cv-item.cv-note textarea.cv-note { flex: 1; width: 100% !
 html.editing #root#root .main .cv-item.cv-note textarea.cv-note { padding-top: 46px; }
 
 /* corner flowers keep inside the page and never lie on a button */
-html #root#root .main .home-grid .glass.panel.now-next { padding-bottom: 92px !important; }
-html #root#root .main .home-grid .glass.panel.now-next::after { right: -8px !important; bottom: -10px !important; width: 96px !important; height: 86px !important; background: url('/crystal/lotus.png') center / contain no-repeat !important; }
+html #root#root .main .home-grid .glass.panel.now-next { padding-bottom: 16px !important; }
+html #root#root .main .home-grid .glass.panel.now-next::after { right: -8px !important; bottom: -6px !important; width: 52px !important; height: 46px !important; background: url('/crystal/lotus.png') center / contain no-repeat !important; }
 html #root#root .main .cr-hero::before { right: 0 !important; }
 html #root#root .main .cr-hero::after { right: 0 !important; bottom: 0 !important; }
 
@@ -4264,3 +4264,114 @@ html #root#root .mail-opt { gap: 10px; align-items: center; flex-wrap: wrap; }
 html #root#root .acct-privacy { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
 html #root#root .acct-privacy label { align-items: center; cursor: pointer; }
 html #root#root .consent p { margin: 0 0 12px; }
+
+/* ═════ 6 Dec 2026: phones — glass of scrolling boxes is CSS (moves with the finger, no jitter); clear, no frost ═════ */
+@media (pointer: coarse) {
+  html #root#root .cb-scroll .css-glass:not(.cr-hero) {
+    background: linear-gradient(155deg, rgba(255,255,255,.18), rgba(255,255,255,.05) 42%, rgba(255,255,255,.12));
+    border: 1px solid rgba(255,255,255,.6);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.75), inset 0 -1px 0 rgba(255,255,255,.3), inset 1px 0 0 rgba(255,255,255,.35), 0 6px 18px rgba(0,0,0,.16);
+  }
+  html #root#root .cb-scroll { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+}
+/* ═════ 6 Dec 2026: pictures are never cropped — whole image, at every width (round avatars/icons excepted) ═════ */
+html #root#root :is(.ha-img, .cr-proj-img img, .hc-thumb img, .look-art img, .sum-img, .bg-gal-it img, .pcard-cover > img.pcard-art, .pcard-cover > img:first-child, .pcard-cover > video, .pcover-art, .pcover img, .pcover video, .gal-item img, .gal-item video, .file-card .thumb img, .nft-img img, .mosaic img, .lb-strip img, .pcard-mosaic img, .aotd img, .hg-card img.ha-img, .hg-card .ha-frame img, .pgal-img img) { object-fit: contain !important; }
+html #root#root .hg-card :is(img.ha-img, .ha-frame img) { max-height: none !important; }
+/* ═════ 6 Dec 2026: phones — the art window sits under the date/buttons at full width, so the whole artwork shows (was an 82px arch = cropped) ═════ */
+@media (max-width: 760px) {
+  html #root#root .main .cr-hero .hero-art { position: relative !important; inset: auto !important; transform: none !important; width: min(100%, 170px) !important; height: auto !important; max-height: none !important; aspect-ratio: 4 / 5; grid-column: 1 / -1; justify-self: center; margin: 14px auto 0 !important; }
+  html #root#root .main .cr-hero .hero-main { padding-right: 0 !important; margin-right: 0 !important; max-width: none !important; }
+  html #root#root .main .cr-hero { height: auto !important; max-height: none !important; }
+  html #root#root .main .cr-hero .hero-art .ha-arch { position: absolute; inset: 0; width: 100% !important; height: 100% !important; }
+}
+html #root#root .ha-ph { object-fit: contain !important; }
+/* ═════ 6 Dec 2026: always readable — top icon buttons get the pearl face of the Edit button; text on phone glass keeps a soft light halo on dark backgrounds ═════ */
+html #root#root .cb-top :is(.search-btn, .bell) { background-image: linear-gradient(#fff 0%, #f4eefc 36%, #dcd2f2 62%, #efe8fb 100%) !important; color: #3d2346 !important; }
+html #root#root .cb-top :is(.search-btn, .bell) svg { color: #3d2346 !important; opacity: 1 !important; }
+@media (pointer: coarse) {
+  html #root#root .cb-scroll .css-glass:not(.cr-hero) { background: linear-gradient(155deg, rgba(255,255,255,.26), rgba(255,255,255,.1) 42%, rgba(255,255,255,.2)); }
+  html #root#root .cb-scroll .main :is(.css-glass, .cr-hero) :is(p, span, small, div, li, time, h3, h4, b, strong, label):not(.btn, .btn *, .chip, .badge) { text-shadow: 0 0 2px #fff, 0 0 6px rgba(255,255,255,.95), 0 0 12px rgba(255,255,255,.8) !important; }
+}
+
+/* ═════ 6 Dec 2026 — COMPACT everywhere (owner: every box only as big as it needs, on every screen) ═════ */
+html #root#root .main .glass.panel:not(.cr-hero) { padding: 16px 20px !important; }
+html #root#root .main .glass.panel :is(.panel-head, h2) { margin-bottom: 8px !important; }
+html #root#root .main .glass.panel h2 { font-size: calc(22px * var(--ts, 1)) !important; line-height: 1.15 !important; }
+html #root#root .main :is(.row, .stack, .col-grid) { gap: 8px; }
+html #root#root .main .btn:not(.btn-sm) { padding: 6px 13px; min-height: 36px; }
+html #root#root .main :is(.task-row, .fu-row, .tpl-row, .bk-row, .idea-it, .routine) { padding: 10px 14px !important; }
+html #root#root .main :is(.card, .kcard, .opp-card, .page-card, .file-card, .now-card) { padding: 12px 14px !important; }
+html #root#root .main :is(.panel-sub, .muted.small, .small.muted) { margin-top: 2px; margin-bottom: 2px; }
+html #root#root .main .home-grid.hg > :is(.hg-now, .hg-plan) { aspect-ratio: auto !important; height: auto !important; min-height: 0 !important; }
+html #root#root .main > * + * { margin-top: 0; }
+html #root#root .main { row-gap: 12px; }
+@media (max-width: 760px) {
+  html #root#root .main .glass.panel:not(.cr-hero) { padding: 12px 14px !important; }
+  html #root#root .main .glass.panel h2 { font-size: calc(19px * var(--ts, 1)) !important; }
+  html #root#root .main .btn:not(.btn-sm) { padding: 5px 11px; min-height: 34px; }
+  html #root#root .main .cr-hero { padding: 12px 14px !important; }
+  html #root#root .main .topbar h1 { font-size: calc(27px * var(--ts, 1)) !important; line-height: 1.1 !important; }
+  html #root#root .main .topbar { gap: 6px !important; margin-bottom: 8px !important; }
+}
+/* Settings → Language */
+html #root#root .set-lang .lang-toggle { display: inline-flex; }
+
+/* ═════ 6 Dec 2026 — readable, calm, professional (owner: chrome script unreadable, menu unreadable, buttons too big) ═════ */
+/* headings: clear sans, solid ink, soft light halo — no chrome fill, no script */
+html #root#root :is(.main, .cb-left, .cb-top) :is(h1, h2, h3, .cr-date, .cr-greet, .script, .d1, .d2) {
+  font-family: Figtree, system-ui, sans-serif !important; font-style: normal !important; font-weight: 700 !important;
+  background: none !important; -webkit-background-clip: border-box !important; background-clip: border-box !important;
+  color: #23102b !important; -webkit-text-fill-color: #23102b !important; filter: none !important;
+  letter-spacing: -0.01em !important; text-transform: none !important;
+  text-shadow: 0 0 2px #fff, 0 0 6px rgba(255,255,255,.95), 0 0 14px rgba(255,255,255,.75) !important;
+}
+html #root#root .main h1 { font-size: calc(24px * var(--ts, 1)) !important; line-height: 1.15 !important; }
+html #root#root .main h2 { font-size: calc(17px * var(--ts, 1)) !important; line-height: 1.2 !important; }
+html #root#root .main h3 { font-size: calc(15px * var(--ts, 1)) !important; }
+html #root#root .main .cr-hero :is(.cr-date, .d1, .d2, h1) { font-size: calc(20px * var(--ts, 1)) !important; line-height: 1.2 !important; }
+html #root#root .main .cr-hero :is(.cr-greet, h2) { font-size: calc(15px * var(--ts, 1)) !important; font-weight: 600 !important; }
+html #root#root :is(.main, .cb-left) :is(h1, h2, h3, .cr-date, .cr-greet)::after { content: none !important; }
+/* every text on the glass stays legible on any background */
+html #root#root :is(.main, .cb-left) :is(p, span, small, li, time, label, b, strong, a, dt, dd, td, th):not(.btn, .btn *, .chip, .chip *, .badge, .badge *) { text-shadow: 0 0 2px #fff, 0 0 6px rgba(255,255,255,.9), 0 0 12px rgba(255,255,255,.6); }
+html #root#root .cb-left :is(.lbl, a, button, span) { color: #1b0a20; -webkit-text-fill-color: #1b0a20; font-weight: 600; }
+html #root#root .cb-left .active :is(.lbl, span) { color: #fff; -webkit-text-fill-color: #fff; text-shadow: 0 1px 2px rgba(90,20,70,.6); }
+html #root#root :is(.main, .cb-left) .muted { color: #4a3550 !important; }
+/* buttons: small and tidy on every screen */
+html #root#root .main .btn { min-height: 30px !important; padding: 4px 11px !important; font-size: calc(13px * var(--ts, 1)) !important; gap: 5px !important; border-radius: 999px; }
+html #root#root .main .btn.btn-sm { min-height: 26px !important; padding: 3px 9px !important; font-size: calc(12px * var(--ts, 1)) !important; }
+html #root#root .main .btn svg { width: 14px !important; height: 14px !important; }
+html #root#root .main .btn.btn-sm svg { width: 13px !important; height: 13px !important; }
+html #root#root .main .cr-hero .qa { display: flex !important; flex-wrap: wrap !important; gap: 6px !important; }
+html #root#root .main .cr-hero .qa .btn { width: auto !important; flex: 0 0 auto !important; }
+html #root#root .main :is(input.input, select.select) { min-height: 32px; padding: 5px 10px; font-size: calc(14px * var(--ts, 1)); }
+html #root#root .main .chip { padding: 2px 8px; font-size: calc(11.5px * var(--ts, 1)); }
+@media (pointer: coarse) { html #root#root .main .btn { min-height: 32px !important; } }
+/* On My Mind: a glimpse of the written text */
+html #root#root .idea-it .idea-snip { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: calc(13px * var(--ts, 1)); color: #3b2843; line-height: 1.35; }
+html #root#root .main .idea-it > b { font-family: Figtree, system-ui, sans-serif !important; font-style: normal !important; font-weight: 700 !important; font-size: calc(14px * var(--ts, 1)) !important; background: none !important; color: #23102b !important; -webkit-text-fill-color: #23102b !important; }
+/* form fields: a light, clear face so typing and placeholders are always readable */
+html #root#root .main :is(input.input, textarea.textarea, select.select) { background: rgba(255,255,255,.72) !important; color: #1b0a20 !important; -webkit-text-fill-color: #1b0a20 !important; border: 1px solid rgba(255,255,255,.9) !important; }
+html #root#root .main :is(input.input, textarea.textarea)::placeholder { color: #6b5872 !important; -webkit-text-fill-color: #6b5872 !important; opacity: 1; }
+html #root#root .main .cr-hero :is(.cr-date, .d1, .d2, h1) { font-size: calc(18px * var(--ts, 1)) !important; }
+
+/* ═════ 6 Dec 2026 — ADAPTIVE CONTRAST (replaces the white halos): text colour follows the background picture ═════ */
+html { --ink: #1a0b20; --ink2: #4b3652; --link: #a3125f; --tsh: 0 1px 1px rgba(255,255,255,.55); --tint: rgba(255,255,255,.26); --edge: rgba(255,255,255,.7); }
+html.bg-dark { --ink: #ffffff; --ink2: rgba(255,255,255,.84); --link: #ffc4e4; --tsh: 0 1px 2px rgba(0,0,0,.65), 0 0 1px rgba(0,0,0,.5); --tint: rgba(16,8,22,.36); --edge: rgba(255,255,255,.45); }
+/* glass faces get a light (or smoky) tint so text always has contrast; still see-through */
+html #root#root .main :is(.glass.panel, .cr-hero) { background-color: var(--tint) !important; }
+html #root#root .cb-scroll .css-glass:not(.cr-hero) { background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,0) 30%), var(--tint) !important; border-color: var(--edge) !important; }
+/* text: one solid colour + a crisp shadow (no blurry glow) */
+html #root#root :is(.main, .cb-left) :is(p, span, small, li, time, label, b, strong, a, dt, dd, td, th, div):not(.btn, .btn *, .chip, .chip *, .badge, .badge *) { text-shadow: var(--tsh) !important; }
+html #root#root :is(.main, .cb-left, .cb-top) :is(h1, h2, h3, .cr-date, .cr-greet, .script, .d1, .d2), html #root#root .main .idea-it > b { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; }
+html #root#root .main :is(.glass.panel, .cr-hero), html #root#root .cb-left { color: var(--ink); }
+html #root#root :is(.main, .cb-left) .muted, html #root#root .idea-it .idea-snip { color: var(--ink2) !important; -webkit-text-fill-color: var(--ink2) !important; }
+html #root#root .cb-left :is(.lbl, .nav-group-h, .cr-hello, .cr-hello *) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; }
+html #root#root .cb-left .active :is(.lbl, span) { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+html #root#root .main a:not(.btn):not(.idea-it):not([class*="card"]):not([class*="item"]) { color: var(--link); -webkit-text-fill-color: var(--link); }
+
+/* contrast guard (src/lib/contrast.ts) */
+html #root#root .ink-fix { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; }
+html.bg-dark #root#root .ink-acc { filter: brightness(1.75) saturate(.9); text-shadow: var(--tsh) !important; }
+html:not(.bg-dark) #root#root .ink-acc { filter: brightness(.6); }
+html #root#root .ink-on-dark { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.6) !important; }
+html #root#root .ink-on-light { color: #1a0b20 !important; -webkit-text-fill-color: #1a0b20 !important; text-shadow: 0 1px 1px rgba(255,255,255,.5) !important; }

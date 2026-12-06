@@ -109,14 +109,36 @@ export function useRealtime(enabled: boolean) {
   const qc = useQueryClient();
   useEffect(() => {
     if (!enabled) return;
-    const ch = supabase.channel('journal-sync');
-    for (const table of Object.keys(TABLE_KEYS)) {
-      ch.on('postgres_changes', { event: '*', schema: 'public', table }, () => {
-        TABLE_KEYS[table].forEach((k) => qc.invalidateQueries({ queryKey: k }));
+    // phones drop the socket in the background: reconnect and refetch when the app comes back, so a change made
+    // on another device (background, profile photo, anything) shows up at once
+    let ch: ReturnType<typeof supabase.channel> | null = null, retry = 0, alive = true;
+    const connect = () => {
+      if (ch) void supabase.removeChannel(ch);
+      ch = supabase.channel('journal-sync');
+      for (const table of Object.keys(TABLE_KEYS)) {
+        ch.on('postgres_changes', { event: '*', schema: 'public', table }, () => {
+          TABLE_KEYS[table].forEach((k) => qc.invalidateQueries({ queryKey: k }));
+        });
+      }
+      ch.subscribe((st) => {
+        if (!alive) return;
+        if (st === 'CHANNEL_ERROR' || st === 'TIMED_OUT' || st === 'CLOSED') { clearTimeout(retry); retry = window.setTimeout(connect, 3000); }
       });
-    }
-    ch.subscribe();
-    return () => { supabase.removeChannel(ch); };
+    };
+    const back = () => {
+      if (document.visibilityState !== 'visible') return;
+      connect();
+      void qc.invalidateQueries({ predicate: (q) => !SYSTEM_DATA.has(String(q.queryKey[0])) || q.queryKey[0] === 'notifications' });
+    };
+    connect();
+    document.addEventListener('visibilitychange', back);
+    addEventListener('online', back);
+    addEventListener('pageshow', back);
+    return () => {
+      alive = false; clearTimeout(retry);
+      document.removeEventListener('visibilitychange', back); removeEventListener('online', back); removeEventListener('pageshow', back);
+      if (ch) void supabase.removeChannel(ch);
+    };
   }, [enabled, qc]);
 }
 

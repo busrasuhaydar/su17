@@ -96,7 +96,7 @@ vec3 mirrored(vec3 R, vec2 p) {
 vec3 chromeLit(vec3 col, vec2 p, vec3 N, float amount) {
   vec3 R = vec3(2.0 * N.z * N.xy, 2.0 * N.z * N.z - 1.0);
   R.xy += vec2(sin(p.x * 0.013 + p.y * 0.007), sin(p.y * 0.019 - p.x * 0.0093)) * 0.30;
-  vec3 m = studio(R, p);
+  vec3 m = mirrored(R, p);   // owner (6 Dec 2026): chrome and glass reflect the background, never a pink studio
   float fres = sq(1.0 - N.z);
   vec3 c = mix(col, m, amount * (0.62 + 0.38 * fres));
   float s1 = pow(max(dot(N, normalize(vec3(-0.42, -0.72, 0.55))), 0.0), 34.0);
@@ -150,8 +150,7 @@ vec3 tube(vec3 col, vec2 p, vec2 g, float e, float c, float rad, float amount) {
 vec3 crystalFrame(vec3 col, vec2 p, vec2 g, float e) {
   col = tube(col, p, g, e, 3.2, 3.3, 0.96);
   col = tube(col, p + 37.0, g, e, 10.8, 2.0, 0.86);
-  vec3 iri = mix(vec3(1.0, 0.72, 0.90), vec3(0.74, 0.82, 1.0), 0.5 + 0.5 * sin(p.x * 0.017 + p.y * 0.023));
-  col = mix(col, iri, exp(-sq((e - 15.0) / 3.5)) * 0.16);
+  col = mix(col, mirrored(vec3(-g * 0.6, 0.5), p), exp(-sq((e - 15.0) / 3.5)) * 0.16);
   float star = pow(max(sin(p.x * 0.017 + p.y * 0.006 + g.y * 1.7), 0.0), 48.0);
   col += vec3(0.99, 0.99, 0.99) * star * exp(-e / 8.0) * (0.35 + 0.65 * max(-g.y, 0.0)) * 0.95;
   float gloss = pow(0.5 + 0.5 * sin(p.x * 0.0085 - p.y * 0.012 + g.x * 2.3 - g.y), 5.0);
@@ -418,8 +417,9 @@ ${LIQUID}void main() {
   g = length(g) > 0.01 ? normalize(g) : vec2(0.0, -1.0);
   float fk = clamp(min(h.x, h.y) / (62.0 * uK), 0.55, 1.4) * uK;
   float Bg = min(24.0 * uK, min(h.x, h.y) * 0.5);
-  vec3 under = bg(p, uBgLod);
-  vec3 col = glassSlab(under, p, g, e, Bg, Bg * 1.9, 0.0);
+  // the face is a gentle lens: the picture behind is magnified a little around the box centre (real glass bends it)
+  vec3 under = bg(c + (p - c) * 0.94, uBgLod);
+  vec3 col = glassSlab(under, p, g, e, Bg, Bg * 2.6, 0.0);
   col = crystalFrame(col, p - c, g, e / fk);
   col = crystalGlints(col, p, c, h, r, e);
   col = rimSparkle(col, p, e);
