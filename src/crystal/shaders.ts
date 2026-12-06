@@ -418,8 +418,8 @@ ${LIQUID}void main() {
   float fk = clamp(min(h.x, h.y) / (62.0 * uK), 0.55, 1.4) * uK;
   float Bg = min(24.0 * uK, min(h.x, h.y) * 0.5);
   // the face is a gentle lens: the picture behind is magnified a little around the box centre (real glass bends it)
-  vec3 under = bg(c + (p - c) * 0.94, uBgLod);
-  vec3 col = glassSlab(under, p, g, e, Bg, Bg * 2.6, 0.0);
+  vec3 under = bg(c + (p - c) * 0.87, uBgLod);
+  vec3 col = glassSlab(under, p, g, e, Bg, Bg * 4.4, 0.0);
   col = crystalFrame(col, p - c, g, e / fk);
   col = crystalGlints(col, p, c, h, r, e);
   col = rimSparkle(col, p, e);
