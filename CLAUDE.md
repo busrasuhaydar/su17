@@ -142,7 +142,7 @@ Rules at the END of `src/styles/crystal.css` win; earlier crystal blocks are ove
 - The picture must be redrawn whenever `.cb-art` appears (`onLoad={repaintBook}` in Shell), otherwise after sign-in the wide picture is squeezed over the content. Check layouts while signed in too.
 - Compact home (`.tall` / `.pbook`, last blocks of crystal.css): low wide date band with small art window; "What should I do now?" (`.hg-now`) and "Today’s Plan" (`.hg-plan`) always first, side by side, near-square, content scrolls inside; tighter panels, headings and buttons on all pages.
 - Page turn: copies keep the `cb-right` class and the live CSS zoom (`zoomOf` in pageTurn.ts); the leaf back stays see-through (the opaque one was rejected).
-- No sign-in bypass in code; the owner signs in themselves.
+- Dev-only auto sign-in (owner's request, 7 Dec 2026): `src/lib/supabase.ts` signs in from git-ignored `.env.development.local` (`VITE_DEV_EMAIL` / `VITE_DEV_PASSWORD`, filled by the owner) only when `import.meta.env.DEV`; not in `vite build`. Never write the password yourself. Sessions persist per origin: if the preview moves to another port (5197, 5198…) it starts signed out — launch config has `autoPort: false`; when 5194 is already served from this folder, open http://localhost:5194 instead.
 
 **Open / not verified**
 - Overdue tasks do not fit the phone "Today’s Plan" box (asked: show only a "7 overdue tasks" line? no answer yet).
@@ -212,3 +212,18 @@ Rules at the END of `src/styles/crystal.css` win; earlier crystal blocks are ove
 - Repo `busrasuhaydar/14su` (remote `journal14`), live https://busrasuhaydar.github.io/14su/.
 - Same code also in `justssu/su-crystal-journal-en` (remote `crystalen`, gh account `justssu`: `gh auth switch -u justssu` before pushing, switch back after), live https://justssu.github.io/su-crystal-journal-en/.
 - Both deploy with `.github/workflows/deploy.yml` (Pages source = GitHub Actions). Do not push to `origin`/13su remotes from here.
+
+## Glass rim & readability (7 Dec 2026)
+- The BOX shader's bending rim is the original (`fk` /62 .55–1.4, `Bg = min(24k, short side × .5)`); never thin it (owner). Content keeps off it with padding at the end of crystal.css ("NOTHING ON A GLASS RIM": panels 26×28, cards/rows 26, month grid 26): every button ≥ `need = max(min(24k, mh/2), 12.8·fk)` from its box edge.
+- Text = `--ink` + 1px `--tsh` ring for both tones (`html, html.bg-dark` define `--tsh`; an older bg-dark soft shadow used to win). Inputs incl. `.qadd-in` and placeholders carry the ring.
+
+## Clarity pass (7 Dec 2026, 15su, not committed)
+- Text on clear glass = ink + ring; anything with its own solid face (chips, tags, buttons, today cell, pop-ups) = solid text, NO ring, no `-webkit-text-stroke` (purple stroke made titles blurry). Chips always have a light solid face.
+- `Dialog` (src/components/ui.tsx) renders through a portal into `#root` (outside `.main`): centred over the whole notebook; its pill buttons are restyled under `.dialog .btn` at the end of crystal.css.
+- Local dev for this folder: launch config `journal15-5198` (port 5198; 5194 is served from 14su).
+- Folder `~/Desktop/Su17` = copy of 15su (7 Dec 2026) for a full chrome + glass, readable-everywhere redesign. Local dev: launch config `su17-5200` (port 5200). No repo of its own yet — do not push.
+
+## Su17 chrome & clear glass look (7 Dec 2026, not committed)
+- Last blocks of `crystal.css`: "CLARITY PASS 2" (copied from Su16) + "Su17 CHROME & CLEAR GLASS" (`html #root#root#root#root#root …`). Tokens `--chr-face/--chr-rim/--chr-pink/--chr-pink-rim`: every button/seg tab/top round button = pearl chrome (primary/active = pink chrome, solid text, no ring); check boxes chrome-rimmed; fields = clear glass with pearl rim (box-shadow, never a gradient behind a see-through face); chips pearl with thin edge.
+- `--tsh` now = 1px ring + soft halo (4px/10px) so ink reads on any picture. Type scale: panel headings 21/650, row titles 15.5/600, meta 12.5/600.
+- Calendar month cells = clear glass + pearl hairline, pills 3 lines with a coloured type edge, no icons. Empty project cover = clear band. Phone hero: quick buttons in rows. Su16's Home idea snippet + project "Show more" fold ported.

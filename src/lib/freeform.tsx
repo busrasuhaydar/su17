@@ -316,14 +316,17 @@ function paintFree(main: HTMLElement, list: { el: HTMLElement; key: string; alt:
     const live = Object.fromEntries(items.filter((i) => shown[i.key] && !i.hidden).map((i) => [i.key, shown[i.key]]));
     const g2 = Math.min(Math.max(gap, 10), 14);
     // a size the user chose is never changed: only push apart what would touch
-    if (Object.values(live).some((v) => v.s)) shown = { ...shown, ...resolveFree(live, null, g2, g.W) };
+    // view mode is always a tidy grid: widths snap to half / full columns (two columns on wide pages), then pack
+    if (raw) shown = { ...shown, ...resolveFree(live, null, g2, g.W) };
     else {
+      if (g.W < 760) for (const k of Object.keys(live)) live[k] = { ...live[k], x: 0, w: 1 }; // narrow page: one tidy column
+      else for (const k of Object.keys(live)) { const v = live[k]; live[k] = { ...v, x: v.x < 0.25 ? 0 : 0.5, w: v.w * g.W < g.W * 0.62 ? (g.W - g2) / 2 / g.W : 1 }; if (live[k].w === 1) live[k].x = 0; }
       // every box takes exactly the height its content needs at the width it really gets: pack, measure, pack again
       const measure = (m: FreeMap) => Object.fromEntries(Object.entries(live).map(([k, v]) => {
         const t = items.find((i) => i.key === k)!.t;
         t.classList.add('fx-abs');
-        setVar(t, '--fx-wd', `${Math.round(m[k].w * g.W)}px`); setVar(t, '--fx-ht', 'auto');
-        return [k, { ...v, h: Math.max(MIN_H, t.offsetHeight) }];
+        setVar(t, '--fx-wd', `${Math.round(m[k].w * g.W)}px`); setVar(t, '--fx-ht', v.s ? `${v.h}px` : 'auto');
+        return [k, { ...v, h: v.s ? v.h : Math.max(MIN_H, t.offsetHeight) }];
       }));
       let packed = packFree(measure(live), g2, g.W);
       packed = packFree(measure(packed), g2, g.W);
@@ -404,7 +407,7 @@ export function useFreeformEngine() {
     if (free && main) {
       // free placement: size and position come from the free map; only "hide" (and phone height) from the box prefs
       list.forEach(({ el, key, alt }) => paintBox(el, savedFor(boxes, key, alt)?.hide ? { hide: true } : undefined));
-      paintFree(main, list, free, u.free_gap ?? GAP_DEFAULT, mode === 'raw');
+      paintFree(main, list, free, u.free_gap ?? GAP_DEFAULT, mode === 'raw' && document.documentElement.classList.contains('editing'));
     } else {
       clearFree(main);
       list.forEach(({ el, key, alt }) => paintBox(el, LIVE.get(el) ?? savedFor(boxes, key, alt)));

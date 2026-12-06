@@ -8,6 +8,14 @@ if (!url || !anon) throw new Error('Supabase settings are missing: .env must con
 
 export const supabase = createClient(url, anon, { auth: { persistSession: true, autoRefreshToken: true }, global: { fetch: trackingFetch(offlineFetch) } });
 
+// Dev only (owner's request): sign in automatically from the git-ignored .env.development.local
+// (VITE_DEV_EMAIL / VITE_DEV_PASSWORD). import.meta.env.DEV is false in `vite build`, so this is dropped from the published app.
+if (import.meta.env.DEV) {
+  const email = import.meta.env.VITE_DEV_EMAIL as string | undefined;
+  const password = import.meta.env.VITE_DEV_PASSWORD as string | undefined;
+  if (email && password) void supabase.auth.getSession().then(({ data }) => { if (!data.session) void supabase.auth.signInWithPassword({ email, password }); });
+}
+
 /** Supabase hatasını kullanıcıya gösterilecek Türkçe mesaja çevirir. */
 export function errText(e: unknown): string {
   const msg = (e as { message?: string })?.message ?? String(e);

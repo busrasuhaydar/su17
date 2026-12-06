@@ -50,7 +50,9 @@ export async function bootBackground() {
     const r = await (await caches.open(BG_CACHE)).match(BG_KEY);
     if (!r) return;
     bootPath = decodeURIComponent(r.headers.get('x-path') ?? '');
-    setBackground(URL.createObjectURL(await r.blob()));
+    const u = URL.createObjectURL(await r.blob());
+    setBackground(u);
+    measureTone(u, true);
   } catch { /* no cache */ }
 }
 async function cacheBackground(path: string | null, url: string | null) {
@@ -66,7 +68,7 @@ async function cacheBackground(path: string | null, url: string | null) {
 }
 
 /** Readable on any picture: how dark is the background behind the notebook → light text + smoky glass (html.bg-dark). */
-function measureTone(url: string | null) {
+function measureTone(url: string | null, local = false) {
   const set = (dark: boolean) => { document.documentElement.classList.toggle('bg-dark', dark); try { localStorage.setItem('su:bgdark', dark ? '1' : '0'); } catch { /* */ } };
   if (!url) { set(false); return; } // built-in castle picture is light
   const im = new Image(); im.crossOrigin = 'anonymous';
@@ -79,7 +81,9 @@ function measureTone(url: string | null) {
       set(L / (d.length / 4) < 0.52);
     } catch { /* no CORS: keep the last choice */ }
   };
-  im.src = url;
+  // a remote picture without CORS headers taints the canvas: read it as a blob first (same bytes, same-origin object URL)
+  if (local) { im.src = url; return; }
+  fetch(url).then((r) => r.blob()).then((b) => { im.src = URL.createObjectURL(b); }).catch(() => { im.src = url; });
 }
 try { if (localStorage.getItem('su:bgdark') === '1') document.documentElement.classList.add('bg-dark'); } catch { /* */ }
 

@@ -119,6 +119,7 @@ function ProjectHeader({ p }: { p: Project }) {
   const toast = useToast();
   const [edit, setEdit] = useState(false);
   const [iconOpen, setIconOpen] = useState(false);
+  const [descOpen, setDescOpen] = useState(false);
   const { art, shuffle } = useCollectionArt();
   const ca = art(p);
   const today = todayKey();
@@ -130,7 +131,7 @@ function ProjectHeader({ p }: { p: Project }) {
   }
   return (
     <header className="phead glass">
-      <div className="pcover" style={{ background: cover ? undefined : `linear-gradient(120deg, ${p.color}55, #FFE3D3 55%, #DDF5F8)` }}>
+      <div className={`pcover${cover || ca ? '' : ' pcover-empty'}`} style={{ background: cover ? undefined : `linear-gradient(120deg, ${p.color}55, #FFE3D3 55%, #DDF5F8)` }}>
         {cover ? <Thumb file={cover} /> : ca ? <img className="pcover-art" src={ca.coverFull} alt="" /> : null}
         <div className="pcover-acts">
           {ca && !cover && <button type="button" className="btn btn-glass btn-sm" onClick={() => shuffle(p.id)}><Shuffle size={13} />Shuffle</button>}
@@ -146,7 +147,8 @@ function ProjectHeader({ p }: { p: Project }) {
         <div style={{ flex: 1, minWidth: 0 }}>
           <div className="row" style={{ gap: 8 }}><Link to="/projects" className="small muted" style={{ textDecoration: 'none' }}>My Projects ›</Link></div>
           <h1 style={{ fontSize: 36 }}>{p.title}</h1>
-          {p.description && <p className="muted" style={{ margin: '4px 0 0', maxWidth: '70ch' }}>{p.description}</p>}
+          {p.description && <p className={`muted pdesc${descOpen ? ' open' : ''}`} style={{ margin: '4px 0 0', maxWidth: '70ch' }}>{p.description}</p>}
+          {p.description && p.description.length > 220 && <button type="button" className="btn btn-ghost btn-xs pdesc-more" onClick={() => setDescOpen((v) => !v)} aria-expanded={descOpen}>{descOpen ? <ChevronLeft size={12} style={{ transform: 'rotate(90deg)' }} /> : <ChevronRight size={12} style={{ transform: 'rotate(90deg)' }} />}{descOpen ? 'Show less' : 'Show more'}</button>}
           <div className="row small" style={{ marginTop: 10, gap: 10 }}>
             <select id="ph-status" className="chip" value={p.status} onChange={(e) => setField({ status: e.target.value as Project['status'] })} style={{ cursor: 'pointer' }} aria-label="Status">
               {Object.entries(PROJECT_STATUS_LABEL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}

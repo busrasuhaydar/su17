@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Undo2 } from 'lucide-react';
 import { errText } from '../lib/supabase';
@@ -40,13 +41,14 @@ export function Dialog({ title, onClose, children, wide }: { title: string; onCl
     ref.current?.querySelector<HTMLElement>('input,textarea,select,button')?.focus();
     return () => document.removeEventListener('keydown', onKey);
   }, [onClose]);
-  return (
+  return createPortal(
     <div className="scrim" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="dialog" role="dialog" aria-modal="true" aria-label={title} ref={ref} style={wide ? { width: 'min(860px,100%)' } : undefined}>
         <h2>{title}</h2>
         {children}
       </div>
-    </div>
+    </div>,
+    document.getElementById('root') ?? document.body,
   );
 }
 

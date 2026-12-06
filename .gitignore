@@ -17,3 +17,7 @@ home-layout-backup-*.json
 .env.e2e
 playwright-report/
 test-results/
+
+# dev-only auto sign-in values (never commit)
+.env.development.local
+*.local

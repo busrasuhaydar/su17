@@ -3,6 +3,8 @@
 export const TR: Record<string, string> = {
   'Undo (Ctrl+Z / ⌘Z)': 'Geri al (Ctrl+Z / ⌘Z)',
   'Redo (Ctrl+Shift+Z / ⇧⌘Z)': 'Yinele (Ctrl+Shift+Z / ⇧⌘Z)',
+  'Show more': 'Devamını göster',
+  'Show less': 'Daha az göster',
 "Images": "Görseller",
 "Videos": "Videolar",
 "Posts": "Gönderiler",

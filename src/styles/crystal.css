@@ -3980,7 +3980,7 @@ html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.
   html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref:not(.never-x):not(.tall) #root .main .cr-hero :is(.cr-date, .hero-sum, .qa) { flex: 0 0 100% !important; }
   html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref:not(.never-x):not(.tall) #root .main .cr-hero .cr-date { display: flex !important; flex-wrap: wrap; column-gap: .25em; font-size: calc(42px * var(--ts, 1)) !important; line-height: 1.2 !important; }
   html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref:not(.never-x):not(.tall) #root .main .cr-hero .cr-date :is(.d1, .d2) { position: static !important; width: auto !important; font-size: inherit !important; }
-  html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref:not(.never-x):not(.tall) #root .main .cr-hero .qa { display: flex !important; flex-wrap: wrap !important; gap: 8px !important; }
+  html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref:not(.never-x):not(.tall) #root .main .cr-hero .qa { display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; gap: 8px !important; }
 }
 @media (max-width: 760px) {
   html.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.xg.ref.ref.ref.ref.pbook:not(.never-x) #root .main .home-grid.hg > :is(.hg-now, .hg-plan) { aspect-ratio: 4 / 5 !important; }
@@ -4341,7 +4341,7 @@ html #root#root .main .btn { min-height: 30px !important; padding: 4px 11px !imp
 html #root#root .main .btn.btn-sm { min-height: 26px !important; padding: 3px 9px !important; font-size: calc(12px * var(--ts, 1)) !important; }
 html #root#root .main .btn svg { width: 14px !important; height: 14px !important; }
 html #root#root .main .btn.btn-sm svg { width: 13px !important; height: 13px !important; }
-html #root#root .main .cr-hero .qa { display: flex !important; flex-wrap: wrap !important; gap: 6px !important; }
+html #root#root .main .cr-hero .qa { display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; gap: 6px !important; }
 html #root#root .main .cr-hero .qa .btn { width: auto !important; flex: 0 0 auto !important; }
 html #root#root .main :is(input.input, select.select) { min-height: 32px; padding: 5px 10px; font-size: calc(14px * var(--ts, 1)); }
 html #root#root .main .chip { padding: 2px 8px; font-size: calc(11.5px * var(--ts, 1)); }
@@ -4375,3 +4375,376 @@ html.bg-dark #root#root .ink-acc { filter: brightness(1.75) saturate(.9); text-s
 html:not(.bg-dark) #root#root .ink-acc { filter: brightness(.6); }
 html #root#root .ink-on-dark { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.6) !important; }
 html #root#root .ink-on-light { color: #1a0b20 !important; -webkit-text-fill-color: #1a0b20 !important; text-shadow: 0 1px 1px rgba(255,255,255,.5) !important; }
+
+/* ═════ 6 Dec 2026 — dark-picture legibility: light inner cards/inputs turn smoky so white text always reads ═════ */
+html.bg-dark #root#root .main :is(.routine, .todo-row, .wday, .wchip, .plan-add, .hero-sum, .row, .task-row, .list-row, .file-row, .ev-row, .up-row, .nn-kind, [class$="-row"], [class*="-row "]):not(.btn, .glass, .ed-item, .hg-card) {
+  background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)) !important;
+  border-color: rgba(255,255,255,.26) !important;
+}
+html.bg-dark #root#root .main .wday.today, html.bg-dark #root#root .main .wday.is-today { background: linear-gradient(180deg, #f26bb0, #d8458f) !important; }
+html.bg-dark #root#root :is(.main, .cb-top, .cb-left) :is(input.input, textarea.textarea, select.input, .input, .textarea):not(.btn) {
+  background: rgba(255,255,255,.1) !important; color: #fff !important; -webkit-text-fill-color: #fff !important; border-color: rgba(255,255,255,.3) !important;
+}
+html.bg-dark #root#root :is(.main, .cb-top, .cb-left) :is(input, textarea)::placeholder { color: rgba(255,255,255,.72) !important; -webkit-text-fill-color: rgba(255,255,255,.72) !important; }
+html.bg-dark { --ink2: rgba(255,255,255,.9); }
+
+/* ═════ 6 Dec 2026 — calm proportions + legibility on any picture ═════ */
+/* stronger (still see-through) tints so text reads on busy / mid-tone pictures too */
+html { --tint: rgba(255,255,255,.36); }
+html.bg-dark { --tint: rgba(0,0,0,.12); }
+html:not(.bg-dark) #root#root .main :is(.routine, .todo-row, .wday, .wchip, .plan-add, .hero-sum, .row, .task-row, .list-row, [class$="-row"]):not(.btn, .glass, .ed-item, .hg-card) { background: rgba(255,255,255,.62) !important; border-color: rgba(255,255,255,.85) !important; }
+html:not(.bg-dark) #root#root .main :is(.input, .textarea) { background: rgba(255,255,255,.78) !important; color: #1a0b20 !important; -webkit-text-fill-color: #1a0b20 !important; }
+html:not(.bg-dark) { --ink2: #3d2944; }
+/* nothing needlessly big */
+html #root#root .main .cr-hero .script, html #root#root .main .cr-hero h1 .script { font-size: calc(46px * var(--ts, 1)) !important; line-height: 1.1 !important; }
+html #root#root .main .cr-hero .cr-heart { font-size: calc(26px * var(--ts, 1)) !important; }
+html #root#root .main .qn-l { font-size: calc(24px * var(--ts, 1)) !important; }
+html #root#root .main .hg-card .script:not(h1 *) { font-size: calc(24px * var(--ts, 1)) !important; }
+html #root#root .main .cr-proj-ic { font-size: calc(26px * var(--ts, 1)) !important; }
+html #root#root .main .hg-card b { font-size: min(1em, calc(24px * var(--ts, 1))); }
+html #root#root .main .hg-art .aotd img { max-height: min(440px, 52vh) !important; width: 100% !important; object-fit: contain !important; }
+@media (max-width: 760px) {
+  html #root#root .main .cr-hero .script { font-size: calc(32px * var(--ts, 1)) !important; }
+  html #root#root .main .hg-art .aotd img { max-height: 300px !important; }
+}
+
+/* ═════ 6 Dec 2026 — dark pictures: every plain text is light (hard-coded dark inks were unreadable) ═════ */
+html.bg-dark #root#root :is(.main, .cb-left, .cb-top) :is(p, span, small, b, strong, em, i, li, time, label, div, a, td, th, dt, dd, h4, h5):not(.btn, .btn *, button, button *, .chip, .chip *, .badge, .badge *, .tr-tag, .tr-tag *, .active, .active *, .wday.today *, .qn-l, input, textarea, select) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; }
+html.bg-dark #root#root :is(.main, .cb-left, .cb-top) :is(.muted, .small.muted, .idea-snip) { color: var(--ink2) !important; -webkit-text-fill-color: var(--ink2) !important; }
+html.bg-dark #root#root .main :is(.ink-acc, .cr-proj-pct) { color: #ffc4e4 !important; -webkit-text-fill-color: #ffc4e4 !important; filter: none !important; }
+html.bg-dark #root#root .main :is(.wcap, .wtxt, .wtemp, .hero-sum) { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+/* buttons/pills always draw their text in their own colour (a white fill on white pills made them unreadable) */
+html #root#root :is(.btn, button, .chip, .badge, .tr-tag, .glass.search-btn, .glass.bell), html #root#root :is(.btn, button, .chip, .badge, .tr-tag) * { -webkit-text-fill-color: currentColor !important; }
+
+/* ═════ 6 Dec 2026 — EVERYWHERE: sizes follow the screen, nothing touches, no needless space, every title readable ═════ */
+/* buttons: normal on computers, smaller on phones (≥761px the whole notebook already scales with the window) */
+html #root#root .cb-book :is(.btn, button.btn) { min-height: 30px !important; padding: 4px 12px !important; font-size: calc(13px * var(--ts, 1)) !important; line-height: 1.15 !important; gap: 5px !important; }
+html #root#root .cb-book .btn.btn-sm { min-height: 27px !important; padding: 3px 10px !important; font-size: calc(12.5px * var(--ts, 1)) !important; }
+html #root#root .cb-book .btn.btn-xs { min-height: 24px !important; padding: 2px 9px !important; font-size: calc(12px * var(--ts, 1)) !important; }
+html #root#root .cb-book .btn.icon-only, html #root#root .cb-book .btn.btn-xs.icon-only { padding: 0 !important; width: 28px !important; min-width: 28px !important; height: 28px !important; min-height: 28px !important; justify-content: center; }
+html #root#root .cb-book .btn.btn-xs svg { width: 12px !important; height: 12px !important; }
+@media (max-width: 760px) {
+  html #root#root .cb-book :is(.btn, button.btn) { min-height: 28px !important; padding: 3px 10px !important; font-size: calc(12.5px * var(--ts, 1)) !important; }
+  html #root#root .cb-book .btn.btn-sm { min-height: 25px !important; padding: 2px 8px !important; font-size: calc(12px * var(--ts, 1)) !important; }
+  html #root#root .cb-book .btn.btn-xs { min-height: 22px !important; padding: 2px 7px !important; font-size: calc(11.5px * var(--ts, 1)) !important; }
+  html #root#root .cb-book .btn.icon-only { width: 26px !important; min-width: 26px !important; height: 26px !important; min-height: 26px !important; }
+  html #root#root .cb-book .btn svg { width: 13px !important; height: 13px !important; }
+}
+/* nothing touches: every row of buttons/chips wraps with a gap; buttons never sit on a glass rim */
+html #root#root .main :is(.qa, .acts, .tr-acts, .meta, .row, .panel-head, .chips, .tags, .toolbar, .btn-row, .actions) { flex-wrap: wrap !important; gap: 6px !important; }
+html #root#root .main :is(.panel-head) { align-items: center !important; row-gap: 6px !important; }
+html #root#root .main :is(.btn, .chip, .tr-tag, .badge) { flex-shrink: 0; max-width: 100%; }
+html #root#root .main .glass.panel > :last-child { margin-bottom: 0 !important; }
+html #root#root .main :is(.glass.panel, .cr-hero) { overflow-wrap: anywhere; }
+
+/* Home hero: compact — greeting with its heart on one line, chips + summary + buttons close together, short art window */
+html #root#root .main .cr-hero { padding: 14px 18px !important; height: auto !important; min-height: 0 !important; }
+html #root#root .main .cr-hero > .hero-main { padding-top: 0 !important; gap: 6px !important; min-height: 0 !important; height: auto !important; }
+html #root#root .main .cr-hero .cr-greet { flex-direction: row !important; flex-wrap: wrap !important; align-items: center !important; gap: 4px 8px !important; margin: 0 !important; height: auto !important; }
+html #root#root .main .cr-hero .cr-greet .script { font-size: calc(34px * var(--ts, 1)) !important; line-height: 1.1 !important; padding: 0 !important; }
+html #root#root .main .cr-hero .cr-heart { font-size: calc(20px * var(--ts, 1)) !important; line-height: 1 !important; margin: 0 !important; }
+html #root#root .main .cr-hero :is(.cr-date, .d1, .d2) { font-size: calc(16px * var(--ts, 1)) !important; margin: 0 !important; }
+html #root#root .main .cr-hero .hero-chips { margin: 0 !important; gap: 6px !important; flex-wrap: wrap !important; height: auto !important; }
+html #root#root .main .cr-hero .wchip { min-height: 28px !important; padding: 2px 10px !important; font-size: calc(13px * var(--ts, 1)) !important; }
+html #root#root .main .cr-hero .wchip svg { width: 18px !important; height: 18px !important; }
+html #root#root .main .cr-hero .hero-sum { margin: 0 !important; padding: 5px 10px !important; min-height: 0 !important; height: auto !important; overflow: visible !important; font-size: calc(13px * var(--ts, 1)) !important; line-height: 1.35 !important; }
+html #root#root .main .cr-hero .qa { margin-top: 2px !important; height: auto !important; }
+@media (min-width: 761px) {
+  html #root#root .main .cr-hero .hero-art { width: 19% !important; max-width: 150px !important; }
+  html #root#root .main .cr-hero > .hero-main { margin-right: calc(min(19%, 150px) + 14px) !important; }
+}
+@media (max-width: 760px) {
+  html #root#root .main .cr-hero { padding: 12px 14px !important; }
+  html #root#root .main .cr-hero .cr-greet .script { font-size: calc(26px * var(--ts, 1)) !important; }
+  html #root#root .main .cr-hero .hero-art { width: min(100%, 120px) !important; margin-top: 8px !important; }
+}
+
+/* lists & empty states: no needless space */
+html #root#root .main .empty { padding: 4px 0 !important; margin: 0 0 6px !important; min-height: 0 !important; text-align: center; }
+html #root#root .main .empty .script { font-size: calc(18px * var(--ts, 1)) !important; line-height: 1.2 !important; margin: 0 0 2px !important; }
+html #root#root .main .empty :is(p, span, small) { font-size: calc(13px * var(--ts, 1)) !important; }
+html #root#root .main .glass.panel h3 { margin: 10px 0 6px !important; }
+html #root#root .main :is(.task-list, .list, .rows) { gap: 6px !important; }
+html #root#root .main .task-row { padding: 8px 12px !important; gap: 8px !important; align-items: flex-start !important; }
+html #root#root .main .task-row .t { min-width: 0; display: flex !important; flex-direction: column !important; gap: 4px !important; }
+html #root#root .main .task-row .meta { font-size: calc(12px * var(--ts, 1)) !important; line-height: 1.3 !important; align-items: center !important; }
+html #root#root .main .task-row .acts { margin-top: 2px !important; }
+html #root#root .main .plan-add { margin: 0 0 4px !important; }
+html #root#root .main input.goal { margin-top: 8px !important; }
+
+/* titles of rows/cards: bold and solid, never lighter than their buttons */
+html #root#root .main :is(.task-row .t > b, .task-row .t > a, .list-row b, .ev-row b, .up-row b, .card b, .kcard b, .file-row b) { font-weight: 700 !important; font-size: calc(15px * var(--ts, 1)) !important; line-height: 1.25 !important; }
+html.bg-dark #root#root .main :is(.task-row, .todo-row, .list-row, .file-row, .ev-row, .up-row) :is(b, strong, a:not(.btn)) { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.7) !important; }
+html:not(.bg-dark) #root#root .main :is(.task-row, .todo-row, .list-row, .file-row, .ev-row, .up-row) :is(b, strong) { color: #1a0b20 !important; -webkit-text-fill-color: #1a0b20 !important; }
+html.bg-dark #root#root .main .glass.panel h3 { color: #ffd2ea !important; -webkit-text-fill-color: #ffd2ea !important; text-shadow: 0 1px 2px rgba(0,0,0,.75) !important; }
+html.bg-dark #root#root .main .empty :is(p, span, small, div) { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.8), 0 0 6px rgba(0,0,0,.5) !important; }
+/* phones: hero = text left, small art window right (no tall empty block) */
+@media (max-width: 760px) {
+  html #root#root#root .main .cr-hero { grid-template-columns: minmax(0, 1fr) 74px !important; column-gap: 10px !important; row-gap: 6px !important; align-items: start !important; }
+  html #root#root#root .main .cr-hero .hero-main > *, html #root#root#root .main .cr-hero .hero-top > * { grid-column: 1 / 2 !important; }
+  html #root#root#root .main .cr-hero .hero-main > .qa { grid-column: 1 / -1 !important; }
+  html #root#root#root .main .cr-hero .hero-art { grid-column: 2 / 3 !important; grid-row: 1 / span 4 !important; width: 74px !important; margin: 0 !important; align-self: start !important; aspect-ratio: 3 / 5 !important; }
+  html #root#root#root .main .cr-hero :is(.cr-date, .d1, .d2) { font-size: calc(14px * var(--ts, 1)) !important; }
+  html #root#root#root .main .cr-hero .cr-greet .script { font-size: calc(22px * var(--ts, 1)) !important; }
+  html #root#root#root .main .cr-hero .cr-heart { font-size: calc(16px * var(--ts, 1)) !important; }
+  html #root#root#root .main .cr-hero .hero-sum { font-size: calc(12.5px * var(--ts, 1)) !important; }
+}
+html #root#root#root .main .cr-hero .cr-greet .script { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; max-width: 100% !important; }
+
+
+/* ═════ 7 Dec 2026 — READABLE EVERYWHERE, INSTANTLY (pure CSS, no late recolouring): see-through glass, no dark/purple/opaque faces.
+   Every text = solid ink chosen by the picture's overall tone + a 1px crisp contrast ring (subtitle style), so it also reads
+   where the picture is locally the opposite tone (white petals on a dark picture, dark spots on a light one). ═════ */
+html { --ring: rgba(255,255,255,.92); --ring2: rgba(255,255,255,.55); --ink: #1a0b20; --ink2: #33203a; --tint: transparent; }
+html.bg-dark { --ring: rgba(0,0,0,.82); --ring2: rgba(0,0,0,.5); --ink: #ffffff; --ink2: rgba(255,255,255,.93); --tint: transparent; }
+html, html.bg-dark { --tsh: -1px 0 0 var(--ring), 1px 0 0 var(--ring), 0 -1px 0 var(--ring), 0 1px 0 var(--ring), -.7px -.7px 0 var(--ring), .7px .7px 0 var(--ring), -.7px .7px 0 var(--ring), .7px -.7px 0 var(--ring), 0 0 3px var(--ring2); }
+/* glass stays clear: no tint, no dark or milky fills on panels, rows, chips or fields */
+html #root#root#root .main :is(.glass.panel, .cr-hero) { background-color: transparent !important; }
+html #root#root#root .cb-scroll .css-glass:not(.cr-hero) { background: linear-gradient(180deg, rgba(255,255,255,.1), rgba(255,255,255,0) 30%) !important; }
+html #root#root#root .main :is(.routine, .todo-row, .wday, .wchip, .plan-add, .hero-sum, .row, .task-row, .list-row, .file-row, .ev-row, .up-row, .nn-kind, [class$="-row"], [class*="-row "]):not(.btn, .glass, .ed-item, .hg-card) { background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.03)) !important; border-color: rgba(255,255,255,.45) !important; }
+html #root#root#root .main :is(.wday.today, .wday.is-today) { background: linear-gradient(180deg, #f26bb0, #d8458f) !important; }
+html #root#root#root :is(.main, .cb-top, .cb-left) :is(input.input, textarea.textarea, select.input, .input, .textarea, .qadd-in, input[type=text], input[type=search], input:not([type]), textarea):not(.btn) { background: rgba(255,255,255,.1) !important; border-color: rgba(255,255,255,.55) !important; color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; }
+html #root#root#root :is(.main, .cb-top, .cb-left) :is(input, textarea)::placeholder { color: var(--ink2) !important; -webkit-text-fill-color: var(--ink2) !important; text-shadow: var(--tsh) !important; opacity: 1; }
+html #root#root#root :is(.main, .cb-top, .cb-left) select option { color: #1a0b20; -webkit-text-fill-color: #1a0b20; background: #fff; text-shadow: none; }
+/* all plain text: solid ink + ring, weight ≥500 */
+html #root#root#root :is(.main, .cb-left, .cb-top) :is(p, span, small, b, strong, em, i, li, time, label, div, a, td, th, dt, dd, h1, h2, h3, h4, h5, h6, .script, .qn-l, .stat b, .wtemp, .focus-t):not(.btn, .btn *, button, button *, .chip, .chip *, .badge, .badge *, .tr-tag, .tr-tag *, .active, .active *, .wday.today *, .wday.is-today *, input, textarea, select, .blocks *, .rt, .rt *, .ink-acc) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; }
+html #root#root#root :is(.main, .cb-left, .cb-top) :is(.muted, .small.muted, .idea-snip, .meta, .meta *, small):not(.btn, .btn *, button, button *, .chip, .chip *, .badge, .badge *, .tr-tag, .tr-tag *) { color: var(--ink2) !important; -webkit-text-fill-color: var(--ink2) !important; }
+html #root#root#root :is(.main, .cb-left) :is(p, li, td, dd, label, span, small, .muted, .meta) { font-weight: 500; }
+html #root#root#root .cb-left :is(.lbl, .nav-group-h) { font-weight: 600; }
+/* accents (links, %, coloured labels) keep their hue but with the same ring */
+html #root#root#root .main :is(.ink-acc, .cr-proj-pct, a:not(.btn):not(.idea-it):not([class*="card"]):not([class*="item"])) { text-shadow: var(--tsh) !important; }
+html.bg-dark #root#root#root .main :is(.ink-acc, .cr-proj-pct) { color: #ffc4e4 !important; -webkit-text-fill-color: #ffc4e4 !important; filter: none !important; }
+html #root#root#root .ink-on-dark, html #root#root#root .ink-on-light { text-shadow: var(--tsh) !important; }
+/* headings that were gradient lettering are solid ink now (a ring would show through clear glyphs) */
+html #root#root#root .main :is(.qn-l, .stat b, .wtemp, .focus-t, .glass.panel h2, .glass.panel h3) { background: none !important; -webkit-background-clip: border-box !important; background-clip: border-box !important; }
+
+/* NOTHING ON A GLASS RIM: the bending rim band is min(24px, ¼ of the box's short side) × notebook scale (shaders.ts Bg) on every box,
+   (the right page is zoomed a little below --k, hence 26px) so content keeps ≥24px (or ½ of its own height on short rows) from each box edge. Rim stays full width; padding makes room. */
+html #root#root#root .main :is(.glass.panel, .cr-hero) { padding: 26px 28px !important; }
+html #root#root#root .main :is(.card, .kcard, .opp-card, .page-card, .pcard, .proj-card, .idea-it, .now-card, .def-box, .auto-build, .bk-drive, .acct-danger, .file-card, .stat, .look-it, .dropzone) { padding: 26px !important; }
+html #root#root#root .main :is(.task-row, .routine, .fu-row, .tpl-row, .bk-row) { padding: 26px !important; }
+html #root#root#root .main .month-grid { padding: 26px !important; gap: 3px !important; }
+html #root#root#root .main .mm-grid { gap: 3px !important; }
+html #root#root#root .main .dropzone :is(.btn, button) { max-width: 100%; min-width: 0; white-space: normal; height: auto; text-align: center; }
+@media (max-width: 760px) {
+  html #root#root#root .main :is(.glass.panel, .cr-hero) { padding: 26px !important; }
+  /* phone task rows: slim delete button so the title column gets the width */
+  html #root#root#root .main .task-row { gap: 8px !important; }
+  html #root#root#root .main .task-row .tr-del { width: 28px !important; height: 28px !important; min-width: 28px !important; min-height: 28px !important; padding: 0 !important; flex: 0 0 28px !important; }
+  html #root#root#root .main .task-row .tr-del svg { width: 14px !important; height: 14px !important; }
+  /* narrow phone page: long button labels wrap instead of being cut, image cards stack, drive row wraps */
+  html #root#root#root .main :is(.btn, button.btn, label.btn) { max-width: 100%; white-space: normal; height: auto; }
+  html #root#root#root .main .look-it { grid-template-columns: minmax(0, 1fr) !important; }
+  html #root#root#root .main .bk-drive { flex-wrap: wrap !important; }
+  /* checkbox labels ("Show completed") keep words whole: tick + text side by side */
+  html #root#root#root .main label.row:has(> input[type=checkbox]) { display: flex !important; flex-wrap: nowrap !important; align-items: center; gap: 8px; overflow-wrap: normal; word-break: normal; }
+  /* phone task rows: tick | title | delete on the first line, tags and notes use the full row width below */
+  html #root#root#root .main .task-row { display: grid !important; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; row-gap: 6px !important; }
+  html #root#root#root#root .main .task-row > .t { display: contents !important; }
+  html #root#root#root .main .task-row > .t > * { grid-column: 1 / -1; min-width: 0; }
+  html #root#root#root .main .task-row > .t > :first-child { grid-column: 2; grid-row: 1; }
+  html #root#root#root .main .task-row > .check { grid-column: 1; grid-row: 1; }
+  html #root#root#root .main .task-row > :is(.tr-del, .tr-subs, .btn) { grid-row: 1; grid-column: 3; }
+}
+/* small switches never touch */
+html #root#root#root .main .seg { gap: 3px !important; row-gap: 5px !important; flex-wrap: wrap; }
+html #root#root#root .qadd-pri { gap: 5px !important; }
+html #root#root#root .main .db-titlecell { gap: 6px !important; }
+html #root#root#root .main .lang-toggle { gap: 3px !important; }
+html #root#root#root .main .tree-row { gap: 4px !important; } html #root#root#root .main .tree-row .tree-add + .tree-add { margin-left: 0 !important; }
+
+/* ═════ 7 Dec 2026 — CLARITY PASS: read at first glance ═════
+   Rule: text on clear glass = ink + ring; anything with its own solid face (chips, tags, buttons, today cell, pop-ups)
+   = solid dark/white text with NO ring (a ring on a solid face makes letters look smeared). */
+html #root#root#root#root :is(.chip, .chip *, .badge, .badge *, .tr-tag, .tr-tag *, .tg-tag, .tg-tag *, .btn, .btn *, .tr-subs, .tr-subs *, .seg button, .seg button *, .wday.today, .wday.today *, .wday.is-today, .wday.is-today *, .dialog, .dialog *, .cr-sheet, .cr-sheet *, .cmdk *, .bell-panel *) { text-shadow: none !important; }
+html #root#root#root#root :is(.tr-tag, .tg-tag) { font-weight: 700 !important; padding: 2px 10px !important; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+/* row titles that are buttons (to-dos) follow the page ink like any other text */
+html #root#root#root#root .main :is(.todo-t, .todo-t *) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; font-weight: 600 !important; }
+/* card titles: solid ink, never purple gradient */
+html #root#root#root#root .main :is(.proj-card h3, .idea-it > b) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; background: none !important; font-weight: 700 !important; }
+/* today in the week strip: deep pink face, white letters */
+html #root#root#root#root .main :is(.wday.today, .wday.is-today) { background: linear-gradient(180deg, #e0559f, #b02a72) !important; border-color: rgba(255,255,255,.85) !important; box-shadow: 0 4px 14px rgba(176,42,114,.45) !important; }
+html #root#root#root#root .main :is(.wday.today, .wday.is-today) :is(a, span, b, small, div, time) { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+/* Today's Plan: plain rows line up with the task cards below (same tick column, same right edge) */
+html #root#root#root#root .main :is(.plan-row, .plan-add) { padding-left: 23px !important; padding-right: 26px !important; gap: 14px !important; align-items: center !important; }
+html #root#root#root#root .main :is(.plan-row, .plan-add) > .check, html #root#root#root#root .main .task-row > .check { width: 22px !important; height: 22px !important; min-width: 22px !important; flex: 0 0 22px !important; }
+html #root#root#root#root .main .plan-row .dot { width: 10px !important; height: 10px !important; flex: 0 0 10px; box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
+html #root#root#root#root .main .plan-add > .btn.icon-only { width: 32px !important; height: 32px !important; min-width: 32px !important; }
+html #root#root#root#root .main .glass.panel:has(> .plan-add) > h3 { margin: 22px 0 12px !important; font-size: calc(17px * var(--ts, 1)) !important; }
+/* delete buttons: always visible, solid little face */
+html #root#root#root#root .main .tr-del { opacity: 1 !important; background: rgba(255,255,255,.88) !important; color: #6b2450 !important; border-radius: 999px !important; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+/* artwork of the day: caption never touches the buttons' glow */
+html #root#root#root#root .main .aotd .small.muted { display: block; margin-bottom: 10px; }
+/* pop-ups: crisp dark text on the near-opaque face */
+html #root#root#root#root :is(.dialog, .cr-sheet) :is(h2, h3, label, span, p, small, .field > span) { color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; }
+html #root#root#root#root .dialog :is(input, textarea, select) { color: #1a0b20 !important; -webkit-text-fill-color: #1a0b20 !important; background: #fff !important; border-color: rgba(120,60,110,.28) !important; }
+/* chips always carry their own solid light face, so their text never depends on the picture */
+html #root#root#root#root .main .chip:not(.on, .active, .chip-on) { background: rgba(255,255,255,.9) !important; color: #3a1440 !important; -webkit-text-fill-color: #3a1440 !important; border-color: rgba(255,255,255,.95) !important; font-weight: 650 !important; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+html #root#root#root#root .main .chip:not(.on, .active, .chip-on) * { color: inherit !important; -webkit-text-fill-color: inherit !important; }
+html #root#root#root#root .main .glass.panel:has(> .plan-add) > h3 { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; background: none !important; }
+/* pop-ups live above the notebook (portal into #root): same pearl pill buttons as the pages */
+html #root#root#root#root .dialog .btn { border: 1.6px solid transparent !important; border-radius: 999px !important; background-origin: border-box !important; background-clip: padding-box, border-box !important; font-weight: 700 !important; color: #1c0716 !important; -webkit-text-fill-color: #1c0716 !important; box-shadow: inset 0 2px 0 #fff, 0 3px 0 #8d92b6, 0 4px 0 #55597e, 0 11px 14px -7px rgba(35,0,55,.6) !important;
+  background-image: linear-gradient(#fff 0%, #f6eefc 40%, #ddd3f1 55%, #f3edfb 85%, #fff), linear-gradient(#fff, #b9b6d8 40%, #8c86b4 55%, #fff 75%, #a79fc8) !important; }
+html #root#root#root#root .dialog .btn.btn-primary { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 1px rgba(90,0,50,.5) !important;
+  background-image: linear-gradient(#ffb6dd 0%, #f75bac 38%, #cf1c80 55%, #e8399a 85%, #ff9fd2), linear-gradient(#fff, #d98cc0 40%, #86386f 55%, #fff 75%, #b5679c) !important; }
+html #root#root#root#root .dialog .btn :is(svg) { color: currentColor !important; }
+html #root#root#root#root .dialog .foot { gap: 12px !important; row-gap: 14px !important; flex-wrap: wrap; }
+html #root#root#root#root .dialog .foot .row { gap: 10px !important; flex-wrap: wrap; }
+/* no coloured outline on letters (purple text-stroke blurred headings and card titles) */
+html #root#root#root#root :is(.main, .cb-left, .cb-top, .dialog) :is(h1, h2, h3, h4, b, strong, span, a, p, div) { -webkit-text-stroke: 0 transparent !important; }
+/* ═════ 7 Dec 2026 — CLARITY PASS 2: every page, every size ═════
+   Same rule as above, applied everywhere: clear glass text = ink + ring; own solid face = solid text, no ring.
+   Words never break in the middle; titles lighter (600) so the ring stays crisp. */
+html.bg-dark { --ring: rgba(0,0,0,.74); --ring2: rgba(0,0,0,.35); }
+html #root#root#root#root :is(.main, .cb-left) :is(p, span, small, b, strong, label, h1, h2, h3, h4, a, li, div, td, th, button) { word-break: normal !important; overflow-wrap: break-word; hyphens: manual !important; }
+html #root#root#root#root .main :is(.task-row .t > b, .plan-row .pt b, .idea-it > b, .fu-main > b, .card h3, .pcard h3) { font-weight: 650 !important; letter-spacing: .005em; }
+html #root#root#root#root .main :is(.task-row, .fu-row) { padding-top: 28px !important; }
+html #root#root#root#root .main .task-row .t > b { display: block; line-height: 1.3; padding-top: 1px; }
+
+/* 1 · Home "This Week": past days stay crisp (dimmed by colour, not by opacity); chips and + carry solid faces */
+html #root#root#root#root .main .wday.past { opacity: 1 !important; }
+html #root#root#root#root .main .wday.past .wd-head :is(.small, b) { color: var(--ink2) !important; -webkit-text-fill-color: var(--ink2) !important; }
+html #root#root#root#root .main .wd-head .small { font-weight: 650 !important; text-transform: none; }
+html #root#root#root#root .main .wd-chip { background: rgba(255,255,255,.94) !important; color: #3a1440 !important; -webkit-text-fill-color: #3a1440 !important; text-shadow: none !important; font-weight: 650 !important; border: 0 !important; border-left: 3px solid #e0559f !important; border-radius: 8px !important; box-shadow: 0 1px 3px rgba(0,0,0,.2) !important; font-size: calc(12px * var(--ts, 1)) !important; padding: 4px 7px !important; }
+html #root#root#root#root .main .wd-chip.e { border-left-color: #0fa39b !important; color: #064e4b !important; -webkit-text-fill-color: #064e4b !important; }
+html #root#root#root#root .main .wday.past .wd-chip { opacity: .78; }
+html #root#root#root#root .main :is(.wday.today, .wday.is-today) .wd-chip { background: #fff !important; color: #8a0f52 !important; -webkit-text-fill-color: #8a0f52 !important; border-left-color: #fff !important; }
+html #root#root#root#root .main .wd-add { opacity: 1 !important; background: rgba(255,255,255,.86) !important; color: #b0136b !important; text-shadow: none !important; box-shadow: 0 1px 3px rgba(0,0,0,.18) !important; border: 0 !important; }
+html #root#root#root#root .main .wd-add svg { color: #b0136b !important; stroke-width: 2.6; }
+
+/* 3 · On My Mind / idea lists: title, two clamped lines, small date */
+html #root#root#root#root .main .idea-list { display: grid; gap: 12px !important; }
+html #root#root#root#root .main .idea-it { display: grid !important; gap: 6px !important; }
+html #root#root#root#root .main .idea-it > b { font-size: calc(16px * var(--ts, 1)) !important; line-height: 1.25; }
+html #root#root#root#root .main .idea-snip { display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; font-size: calc(14px * var(--ts, 1)) !important; line-height: 1.45 !important; font-weight: 500 !important; }
+html #root#root#root#root .main .idea-it .stamp { font-size: calc(12px * var(--ts, 1)) !important; opacity: .9; }
+
+/* 4 · Contacts follow-ups: "Overdue · date" is a solid red label; box hugs its rows */
+html #root#root#root#root .main .fu-panel { align-self: start !important; height: auto !important; min-height: 0 !important; }
+html #root#root#root#root .main .fu-main { display: grid !important; gap: 6px; justify-items: start; text-align: left; }
+html #root#root#root#root .main .fu-main .small { display: inline-flex !important; align-items: center; gap: 5px; padding: 2px 10px; border-radius: 999px; background: rgba(255,255,255,.92); color: #4b3652 !important; -webkit-text-fill-color: #4b3652 !important; text-shadow: none !important; font-weight: 650 !important; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+html #root#root#root#root .main .fu-row.late .fu-main .small { background: #ffe3e8; color: #a3123a !important; -webkit-text-fill-color: #a3123a !important; }
+html #root#root#root#root .main .fu-main .small svg { color: currentColor !important; }
+
+/* 5 · Month in review: tiles never squeeze words; light tiles with solid dark text */
+html #root#root#root#root .main .sum-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)) !important; align-items: start; }
+html #root#root#root#root .main .sum-stats { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)) !important; gap: 10px !important; }
+html #root#root#root#root .main .sum-stats > div { background: rgba(255,255,255,.86) !important; border-radius: 16px !important; padding: 14px 16px !important; display: grid; gap: 2px; align-content: start; box-shadow: 0 1px 4px rgba(0,0,0,.16); min-width: 0; }
+html #root#root#root#root .main .sum-stats > .sum-wide { grid-column: 1 / -1; }
+html #root#root#root#root .main .sum-stats :is(b, span) { color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; -webkit-text-stroke: 0 !important; }
+html #root#root#root#root .main .sum-stats > div > b:first-child { font-size: calc(30px * var(--ts, 1)) !important; font-weight: 750 !important; line-height: 1.1; color: #b0136b !important; -webkit-text-fill-color: #b0136b !important; }
+html #root#root#root#root .main .sum-stats > div > span { font-size: calc(13px * var(--ts, 1)) !important; font-weight: 600 !important; line-height: 1.3; }
+html #root#root#root#root .main .sum-stats :is(.sum-proj, .sum-moods) { font-size: calc(17px * var(--ts, 1)) !important; font-weight: 700 !important; line-height: 1.3; }
+
+/* 6 · Project header: an empty cover is a slim band; long description folds to 4 lines */
+html #root#root#root#root .main .pcover.pcover-empty { height: 84px !important; min-height: 0 !important; }
+html #root#root#root#root .main .pdesc:not(.open) { display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+html #root#root#root#root .main .pdesc { line-height: 1.5 !important; }
+html #root#root#root#root .main .pdesc-more { margin: 6px 0 8px; }
+html #root#root#root#root .main :is(.stat, .pstat) :is(span, small, .small) { line-height: 1.3 !important; }
+
+/* 7 · Calendar month: pills have a solid face; time + title on up to two lines; done ones are faded, not just struck */
+html #root#root#root#root .main .mcell .pill { white-space: normal !important; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; text-overflow: ellipsis; overflow-wrap: anywhere !important;
+  background: rgba(255,255,255,.94) !important; color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; font-size: calc(11.5px * var(--ts, 1)) !important; font-weight: 650 !important; line-height: 1.25 !important; padding: 3px 6px !important; border-radius: 7px !important; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+html #root#root#root#root .main .mcell .pill.done { opacity: .62; text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: rgba(42,15,44,.5); }
+html #root#root#root#root .main .mcell .pill * { color: inherit !important; -webkit-text-fill-color: inherit !important; text-shadow: none !important; }
+html #root#root#root#root .main .topbar { padding-top: 6px; }
+
+/* 8 · Mood picker: even grid, small whole-word labels on the light face */
+html #root#root#root#root .main .moods { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)) !important; gap: 8px !important; }
+html #root#root#root#root .main .moods .mood { width: auto !important; min-width: 0 !important; height: auto !important; padding: 8px 2px 7px !important; background: rgba(255,255,255,.86) !important; }
+html #root#root#root#root .main .moods .mood small { font-size: calc(11.5px * var(--ts, 1)) !important; line-height: 1.2 !important; white-space: nowrap !important; color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; font-weight: 650 !important; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+html #root#root#root#root .main .moods .mood > span { width: 36px !important; height: 36px !important; font-size: calc(22px * var(--ts, 1)) !important; }
+html #root#root#root#root .main .wd-chip { white-space: normal !important; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere !important; text-align: left; line-height: 1.25 !important; max-width: 100%; }
+html #root#root#root#root .main .mcell .pill { overflow-wrap: break-word !important; padding: 3px 4px !important; font-size: calc(11px * var(--ts, 1)) !important; letter-spacing: -.01em; }
+html #root#root#root#root .main .moods { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)) !important; gap: 6px !important; }
+/* light solid faces found by the contrast sweep: dark text, no ring */
+html #root#root#root#root .main :is(.cr-proj-pct, .pgal-item figcaption, .pgal-item figcaption *) { color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; }
+html #root#root#root#root .main .cr-proj-pct { color: #b0136b !important; -webkit-text-fill-color: #b0136b !important; font-weight: 700 !important; }
+html #root#root#root#root .main .pill, html #root#root#root#root .main .pill * { color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; }
+html #root#root#root#root .main .pill { font-weight: 650 !important; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+html #root#root#root#root .main .pill.done { opacity: .62; }
+html #root#root#root#root .main :is(.mood, .mood *, .mood-orb-e, .pcard-icon) { text-shadow: none !important; }
+/* stat tiles: labels stay whole words (phones get slimmer side padding + smaller label) */
+html #root#root#root#root .main .stat :is(span, small, .small, .muted) { line-height: 1.3 !important; }
+@media (max-width: 760px) {
+  html #root#root#root#root .main .stat-row { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  html #root#root#root#root .main .stat { padding: 20px 16px !important; min-width: 0 !important; }
+  html #root#root#root#root .main .stat :is(span, small, .small, .muted) { font-size: calc(12px * var(--ts, 1)) !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+}
+/* file names: one clean line with "…" (full name stays in the title tooltip) */
+html #root#root#root#root .main .pgal-item figcaption > span:first-child { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html #root#root#root#root .main .stat-row { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 118px), 1fr)) !important; gap: 10px !important; }
+html #root#root#root#root .main .stat :is(span, small, .small, .muted) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+@media (max-width: 760px) { html #root#root#root#root .main .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+/* database chips: own light face → dark text, no ring */
+html #root#root#root#root .main .db-chip, html #root#root#root#root .main .db-chip * { color: #2a0f2c !important; -webkit-text-fill-color: #2a0f2c !important; text-shadow: none !important; font-weight: 650 !important; }
+
+/* ═════ 7 Dec 2026 — Su17 CHROME & CLEAR GLASS: one look for every control, one type scale ═════
+   Glass stays clear (WebGL). Every control is polished pearl chrome (pink-lilac studio chrome); primary = pink chrome.
+   Text on clear glass = ink + crisp 1px ring + soft halo (reads on any picture); text on a solid face = solid, no ring. */
+html { --chr-face: linear-gradient(#ffffff 0%, #f7f0fc 38%, #e2d8f2 52%, #f4eefb 80%, #ffffff); --chr-rim: linear-gradient(160deg, #ffffff 0%, #c9c2e4 30%, #8a82b2 50%, #ffffff 70%, #b3a8d2); --chr-pink: linear-gradient(#ffc2e2 0%, #f766b3 38%, #d02482 54%, #e8419f 84%, #ffa8d6); --chr-pink-rim: linear-gradient(160deg, #fff 0%, #e6a0cc 30%, #8e3a73 50%, #fff 70%, #c070a4); --chr-ink: #241030; }
+html, html.bg-dark { --tsh: -1px 0 0 var(--ring), 1px 0 0 var(--ring), 0 -1px 0 var(--ring), 0 1px 0 var(--ring), -.7px -.7px 0 var(--ring), .7px .7px 0 var(--ring), -.7px .7px 0 var(--ring), .7px -.7px 0 var(--ring), 0 0 4px var(--ring2), 0 0 10px var(--ring2); }
+html.bg-dark { --ring2: rgba(0,0,0,.55); }
+
+/* type scale */
+html #root#root#root#root#root .main :is(.glass.panel > h2, .glass.panel > h3, .panel-h h2, .panel-h h3, section > h2) { font-size: calc(21px * var(--ts, 1)) !important; font-weight: 650 !important; letter-spacing: .005em; line-height: 1.25 !important; }
+html #root#root#root#root#root .main :is(.task-row .t > b, .plan-row .pt b, .plan-row b, .todo-t, .idea-it > b, .fu-main > b, .card h3, .pcard h3, .proj-card h3) { font-size: calc(15.5px * var(--ts, 1)) !important; font-weight: 600 !important; line-height: 1.3 !important; }
+html #root#root#root#root#root .main :is(p, li, td, dd) { line-height: 1.5; }
+html #root#root#root#root#root .main :is(.small, small, .meta, .stamp) { font-size: calc(12.5px * var(--ts, 1)); font-weight: 600; }
+
+/* pearl chrome buttons, pills, segmented tabs (pages + top strip) */
+html #root#root#root#root#root :is(.main, .cb-top) :is(.btn.btn-glass, .btn.btn-ghost:not(.icon-only), .btn:not(.btn-primary, .btn-ghost, .btn-danger), .search-btn, .bell, .seg button:not(.on, .active, [aria-pressed=true], [aria-selected=true])) {
+  border: 1.5px solid transparent !important; background-image: var(--chr-face), var(--chr-rim) !important; background-origin: border-box !important; background-clip: padding-box, border-box !important; background-color: transparent !important;
+  color: var(--chr-ink) !important; -webkit-text-fill-color: var(--chr-ink) !important; text-shadow: none !important; font-weight: 650 !important; box-shadow: 0 2px 6px rgba(60,20,70,.22), inset 0 1px 0 #fff !important; }
+html #root#root#root#root#root :is(.main, .cb-top) :is(.btn.btn-primary, .seg button:is(.on, .active, [aria-pressed=true], [aria-selected=true])) {
+  border: 1.5px solid transparent !important; background-image: var(--chr-pink), var(--chr-pink-rim) !important; background-origin: border-box !important; background-clip: padding-box, border-box !important; background-color: transparent !important;
+  color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 1px rgba(90,0,50,.55) !important; font-weight: 700 !important; box-shadow: 0 3px 8px rgba(176,30,110,.35), inset 0 1px 0 rgba(255,255,255,.7) !important; }
+html #root#root#root#root#root :is(.main, .cb-top) :is(.btn, .search-btn, .bell, .seg button) :is(svg, span, b, small) { color: inherit !important; -webkit-text-fill-color: inherit !important; text-shadow: inherit !important; }
+html #root#root#root#root#root :is(.main, .cb-top) .btn.btn-ghost.icon-only { background: rgba(255,255,255,.82) !important; border: 1.5px solid rgba(255,255,255,.95) !important; color: #6b2450 !important; box-shadow: 0 0 0 1px rgba(140,130,180,.55), 0 1px 4px rgba(0,0,0,.2) !important; border-radius: 999px !important; }
+html #root#root#root#root#root .main .btn.btn-ghost.icon-only svg { color: #6b2450 !important; }
+html #root#root#root#root#root .main .btn:is(:hover, :focus-visible) { filter: brightness(1.04) saturate(1.05); }
+
+/* chrome check boxes */
+html #root#root#root#root#root .main .check { border: 0 !important; border-radius: 7px !important; box-shadow: inset 0 0 0 2px #fff, 0 0 0 1.5px #8a82b2, 0 1px 4px rgba(40,10,50,.3) !important; }
+html #root#root#root#root#root .main .check:empty { background: rgba(255,255,255,.78) !important; }
+html #root#root#root#root#root .main .check.ghost { opacity: .7; }
+
+/* fields: clear glass inside a thin chrome rim */
+html #root#root#root#root#root :is(.main, .cb-top, .cb-left) :is(input.input, textarea.textarea, select.input, .input, .textarea, .qadd-in, input[type=text], input[type=search], input:not([type]), textarea):not(.btn) {
+  border: 1.5px solid rgba(255,255,255,.78) !important; background: rgba(255,255,255,.14) !important; box-shadow: 0 0 0 1px rgba(138,130,178,.65), inset 0 1px 3px rgba(0,0,0,.14) !important; }
+
+/* chips/tags: pearl face with a thin chrome edge, solid dark text */
+html #root#root#root#root#root .main :is(.chip:not(.on, .active, .chip-on), .tr-tag, .tg-tag, .db-chip) { border: 1px solid rgba(140,130,180,.55) !important; box-shadow: inset 0 1px 0 #fff, 0 1px 3px rgba(0,0,0,.18) !important; }
+
+/* Home week: past day headings stay full ink; today cell = pink chrome */
+html #root#root#root#root#root .main :is(.wday.today, .wday.is-today) { background: var(--chr-pink) !important; border: 1.5px solid #fff !important; }
+html #root#root#root#root#root .main .wday.past .wd-head :is(.small, b, span) { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; }
+html #root#root#root#root#root .main .wday.past .wd-chip { opacity: .85; }
+
+/* Today's Plan: titles never under the rim, never heavy */
+html #root#root#root#root#root .main .task-row .t { min-width: 0; padding-right: 4px; }
+html #root#root#root#root#root .main .task-row .t > b { white-space: normal !important; overflow: visible !important; }
+
+/* calendar month: clear glass cells with a pearl hairline (no grey faces); pills keep their type as a coloured edge */
+html #root#root#root#root#root .main .mcell { background: rgba(255,255,255,.06) !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.42) !important; border-color: transparent !important; }
+html #root#root#root#root#root .main .mcell.out { background: transparent !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.22) !important; }
+html #root#root#root#root#root .main .mcell:hover { background: rgba(255,255,255,.14) !important; }
+html #root#root#root#root#root .main .mcell .pill { border-left: 3px solid var(--cal-task, #e0559f) !important; }
+html #root#root#root#root#root .main .mcell .pill.event { border-left-color: var(--cal-event, #0fa39b) !important; }
+html #root#root#root#root#root .main .mcell .pill.post { border-left-color: var(--cal-post, #8a6cf0) !important; }
+html #root#root#root#root#root .main .month-grid > :not(.mcell) { background: transparent !important; color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; text-shadow: var(--tsh) !important; font-weight: 700 !important; }
+html #root#root#root#root#root .main .mcell .pill { -webkit-line-clamp: 3 !important; line-clamp: 3 !important; }
+html #root#root#root#root#root .main .mcell .pill svg { display: none !important; }
+/* project header without a cover picture: clear glass band, so its text follows the page ink */
+html #root#root#root#root#root .main .pcover.pcover-empty { background: linear-gradient(120deg, rgba(255,255,255,.16), rgba(255,255,255,.03)) !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.42) !important; }
+/* phone hero: date + art side by side, summary and quick buttons use the full width (buttons in rows, not a column) */
+@media (max-width: 760px) {
+  html #root#root#root#root#root .main .cr-hero { grid-template-columns: minmax(0, 1fr) 84px !important; column-gap: 14px !important; }
+  html #root#root#root#root#root .main .cr-hero :is(.hero-sum, .qa) { grid-column: 1 / -1 !important; width: auto !important; max-width: none !important; }
+  html #root#root#root#root#root .main .cr-hero .qa { display: flex !important; flex-direction: row !important; flex-wrap: wrap !important; gap: 8px !important; }
+  html #root#root#root#root#root .main .cr-hero .qa .btn { flex: 0 0 auto; }
+}
+@media (max-width: 760px) { html #root#root#root#root#root .main .cr-hero .qa > * { width: auto !important; max-width: 100% !important; } }
+@media (max-width: 760px) { html #root#root#root#root#root .main .cr-hero :is(.qa, .hero-sum) { justify-self: stretch !important; width: 100% !important; } }
+@media (max-width: 760px) { html #root#root#root#root#root .main input.goal { font-size: calc(13.5px * var(--ts, 1)) !important; } }

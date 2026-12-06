@@ -391,7 +391,7 @@ function IdeasCard() {
           {recent.map((i) => (
             <Link key={i.id} to="/ideas" className="idea-it">
               <b>{i.title}</b>
-              {i.body?.trim() && <span className="idea-snip">{i.body.trim().replace(/\s+/g, ' ').slice(0, 140)}</span>}
+              {i.body?.trim() && <span className="idea-snip">{((b) => b.length > 160 ? b.slice(0, 160).replace(/\s+\S*$/, '') + '…' : b)(i.body.trim().replace(/\s+/g, ' '))}</span>}
               <Stamp created={i.created_at} updated={i.updated_at} />
             </Link>
           ))}
@@ -491,7 +491,7 @@ function Routines() {
   const upcoming = items.filter((r) => r.days >= 0);
   const overdue = items.filter((r) => r.days < 0);
   const [allOpen, setAllOpen] = useState(false);
-  const shown = allOpen ? [...upcoming, ...overdue] : upcoming.slice(0, 5);
+  const shown = allOpen ? [...upcoming, ...overdue] : upcoming.slice(0, 2);
   const { openEvent } = useEditors();
   const save = useSaveTask();
   const { openTask } = useEditors();
