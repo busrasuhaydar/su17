@@ -4748,3 +4748,10 @@ html #root#root#root#root#root .main .pcover.pcover-empty { background: linear-g
 @media (max-width: 760px) { html #root#root#root#root#root .main .cr-hero .qa > * { width: auto !important; max-width: 100% !important; } }
 @media (max-width: 760px) { html #root#root#root#root#root .main .cr-hero :is(.qa, .hero-sum) { justify-self: stretch !important; width: 100% !important; } }
 @media (max-width: 760px) { html #root#root#root#root#root .main input.goal { font-size: calc(13.5px * var(--ts, 1)) !important; } }
+
+/* owner (7 Dec): every small text and small heading gets the soft white blur band of "Next 7 days scheduled" */
+html #root#root#root#root#root#root .main :is(.small, small, .muted, .meta, .stamp, h4, h5, .eyebrow, .kicker, .sec-h, .hint):not(.btn, .btn *, button, button *, .chip, .chip *, .badge, .badge *, .tr-tag, .tr-tag *, .tg-tag, .tg-tag *, .pill, .pill *, .wd-chip, .wd-chip *, .wday.today *, .wday.is-today *, .sum-stats *, .fu-main .small, .mood *, .stat *, input, textarea, select, label.btn *):not(:has(.small, small, .muted, .btn, button, input)) {
+  background-color: rgba(255,255,255,.3) !important; box-shadow: 0 0 10px 4px rgba(255,255,255,.3) !important; border-radius: 8px; padding-inline: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+html.bg-light #root#root#root#root#root#root :is(.main, .cb-left) :is(.small, small, .muted, .meta, .stamp) { background-color: rgba(255,255,255,.45) !important; }
+html #root#root#root#root#root#root .main :is(.todo-t, .plan-row .pt b, .plan-row b, .task-row .t > b, .idea-it > b, .fu-main > b, .card h3, .pcard h3, .proj-card h3, .glass.panel h3, .glass.panel > h4, .wd-head b):not(.btn, button *):not(:has(.btn, button, input)) {
+  background-color: rgba(255,255,255,.3) !important; box-shadow: 0 0 10px 4px rgba(255,255,255,.3) !important; border-radius: 8px; padding-inline: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; width: fit-content; max-width: 100%; }
